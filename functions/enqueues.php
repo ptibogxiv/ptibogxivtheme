@@ -13,15 +13,15 @@ function ptibogxivtheme_enqueues() {
 	}
 	*/
 	$css = 'bootstrap/css';
-	$versionbase = '6.0.0-alpha.1'; 
+	$versionbase = '6.0.0-alpha.2'; 
 	$version = $versionbase; 
 	//if (!empty(get_theme_mod( 'ptibogxivtheme_css')) && $version != $versionbase && empty(get_option('doliconnectbeta'))) {
 	//	$css = 'bootstrap/css';
 	//	$version = $versionbase;
 	//}
-	wp_register_style( 'bootstrap.min', 'https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css', array(), $version );
+	wp_register_style( 'bootstrap.min', 'https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css', array(), $version );
 	wp_enqueue_style( 'bootstrap.min');
-	wp_register_script( 'bootstrap.bundle.min', 'https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js', array('jquery'), $version, true);
+	wp_register_script( 'bootstrap.bundle.min', 'https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js', array('jquery'), $version, true);
   	wp_enqueue_script( 'bootstrap.bundle.min');
   	wp_register_script( 'font-awesome', 'https://use.fontawesome.com/releases/v7.3.1/js/all.js', array(), '7.3.1');
 	wp_enqueue_script( 'font-awesome');

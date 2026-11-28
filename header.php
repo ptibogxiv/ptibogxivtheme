@@ -74,10 +74,11 @@ if ( function_exists( 'wp_body_open' ) ) {
         ) );
         ?>
         <div class="d-flex d-none md:d-block">
-                <ul class="navbar-nav">
+          <ul class="navbar-nav">
             <?php if ( ( function_exists('doliModalButton') && function_exists('doliListLang') && !empty(doliListLang(array( 'raw' => 1 ))) ) && !(is_multisite() && !empty(get_theme_mod( 'ptibogxivtheme_networkbar_color'))) ) { ?>
               <li class="nav-item"><?php echo doliModalButton('doliSelectlang', 'doliSelectlangHeader', "<i class='fa-solid fa-language fa-2x fa-fw'></i>", 'button', 'nav-link '.ptibogxivtheme_NavbarTopFg(), get_the_ID(), $_SERVER["QUERY_STRING"]); ?></li>
             <?php } ?>
+            <?php echo ptibogxivtheme_LoginMenu($redirect_to); ?>
             <?php if ( function_exists('doliconnecturl') && doliconnectid('dolicart') > 0 ) { ?>
               <?php if (!is_page(doliconnectid('dolicart')) && function_exists('doliOffcanvasCart')) { ?>
                 <li class="nav-item"><a class="nav-link <?php echo ptibogxivtheme_NavbarTopFg() ?>" type="button" data-bs-toggle="drawer" data-bs-target="#offcanvasDoliCartLabel" aria-controls="offcanvasDoliCartLabel" aria-label="<?php _e('Cart', 'ptibogxivtheme'); ?>"><span class="fa-layers fa-2x fa-fw"><i class="fa-solid fa-basket-shopping"></i><span class="fa-layers-counter" id="DoliHeaderCartItems" style="background:Tomato"><?php echo doliconnect_countitems(doliConnect('order', wp_get_current_user())); ?></span></span></a></li>
@@ -85,7 +86,6 @@ if ( function_exists( 'wp_body_open' ) ) {
                 <li class="nav-item"><a class="nav-link <?php echo ptibogxivtheme_NavbarTopFg() ?>" href="<?php echo doliconnecturl('dolicart'); ?>" title="<?php _e('Cart', 'ptibogxivtheme'); ?>"><span class="fa-layers fa-2x fa-fw"><i class="fa-solid fa-basket-shopping"></i><span class="fa-layers-counter" id="DoliFooterCartItems" style="background:Tomato"><?php echo doliconnect_countitems(doliConnect('order', wp_get_current_user())); ?></span></span></a></li>
               <?php } ?>
             <?php } ?>
-          <?php echo ptibogxivtheme_LoginMenu($redirect_to); ?>
           </ul>
         </div>
       </div>

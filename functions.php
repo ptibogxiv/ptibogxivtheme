@@ -200,7 +200,8 @@ function ptibogxivtheme_init() {
 				$html .= '<span class="avatar avatar-sm">'.get_avatar( $current_user->ID, '', '', '', array( 'class' => 'avatar-img' ) ) . '</span>';
 			} else {
 				$html .= '<span class="avatar avatar-sm theme-primary">';
-				$html .= strtoupper($current_user->user_firstname ? substr(esc_html($current_user->user_firstname), 0, 2) : substr(esc_html($current_user->user_login), 0, 2));
+				$html .= strtoupper($current_user->user_firstname ? substr(esc_html($current_user->user_firstname), 0, 1) : substr(esc_html($current_user->user_login), 0, 1));
+				$html .= strtoupper($current_user->user_lastname ? substr(esc_html($current_user->user_lastname), 0, 1) : substr(esc_html($current_user->user_login), 1, 1));
 				$html .= '</span>';
 			}
 			$html .= '</button>

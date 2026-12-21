@@ -87,11 +87,13 @@ function ptibogxivtheme_init() {
 	function ptibogxivtheme_login_enqueue_scripts() {
 		$custom_logo_id = get_theme_mod( 'custom_logo' );
 		$logo = wp_get_attachment_image_src( $custom_logo_id , 'full' );
-		?>
-		<style type="text/css" media="screen">
-		#login h1 a{ background-image:url( <?php echo esc_url( $logo[0] ); ?> ); }
-		</style>
-		<?php
+		if ( isset( $logo[0] ) && ! empty( $logo[0] ) ) {
+			?>
+			<style type="text/css" media="screen">
+			#login h1 a{ background-image:url( <?php echo esc_url( $logo[0] ); ?> ); }
+			</style>
+			<?php 
+		}
 	}
 	add_action( 'login_enqueue_scripts', 'ptibogxivtheme_login_enqueue_scripts' );
 

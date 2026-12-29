@@ -8,6 +8,6 @@ Stable tag: 10.4.0
 Requires PHP: 8.2
 Donate link: https://ptibogxiv.eu
 
-This plugin will synchronize your dolibarr's informations in a wordpress customer interface
+
 
 == Description ==

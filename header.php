@@ -75,8 +75,8 @@ if ( function_exists( 'wp_body_open' ) ) {
         ?>
         <div class="d-flex d-none md:d-block">
           <ul class="navbar-nav">
-            <?php if ( ( function_exists('doliDialogButton') && function_exists('doliListLang') && !empty(doliListLang(array( 'raw' => 1 ))) ) && !(is_multisite() && !empty(get_theme_mod( 'ptibogxivtheme_networkbar_color'))) ) { ?>
-              <li class="nav-item"><?php echo doliDialogButton('doliSelectlang', 'doliSelectlangHeader', "<i class='fa-solid fa-language fa-2x fa-fw'></i>", 'button', 'nav-link '.ptibogxivtheme_NavbarTopFg(), get_the_ID(), $_SERVER["QUERY_STRING"]); ?></li>
+            <?php if ( ( function_exists('doliModalButton') && function_exists('doliListLang') && !empty(doliListLang(array( 'raw' => 1 ))) ) && !(is_multisite() && !empty(get_theme_mod( 'ptibogxivtheme_networkbar_color'))) ) { ?>
+              <li class="nav-item"><?php echo doliModalButton('doliSelectlang', 'doliSelectlangHeader', "<i class='fa-solid fa-language fa-2x fa-fw'></i>", 'button', 'nav-link '.ptibogxivtheme_NavbarTopFg(), get_the_ID(), $_SERVER["QUERY_STRING"]); ?></li>
             <?php } ?>
             <?php echo ptibogxivtheme_LoginMenu($redirect_to); ?>
             <?php if ( function_exists('doliconnecturl') && doliconnectid('dolicart') > 0 ) { ?>

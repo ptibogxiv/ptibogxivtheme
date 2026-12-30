@@ -26,7 +26,7 @@ The Single Posts Loop
     </section>
 <?php the_terms( $post->ID, 'post_tag', '<hr><i class="fas fa-tags"></i> ', ' ', '<br><br>'); ?>
 <?php echo ptibogxivtheme_social()."<br>"; ?> 
-<div class="card card-row mb-3">
+<div class="card card-row">
   <?php echo get_avatar(get_the_author_meta('ID'),80);?>
   <div class="card-body">
     <h4 class="card-title"><?php echo get_the_author(); ?></h4>

@@ -69,7 +69,7 @@ if ( function_exists( 'wp_body_open' ) ) {
           'menu_class'		  => '',
           'fallback_cb'		  => '__return_false',
           'items_wrap'		  => '<ul id="%1$s" class="navbar-nav me-auto mb-3 lg:mb-0 %2$s">%3$s</ul>',
-          'depth'			      => 2,
+          'depth'			      => 0,
           'walker'  	      => new ptibogxivtheme_walker_nav_menu()
         ) );
         ?>

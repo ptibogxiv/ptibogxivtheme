@@ -26,9 +26,14 @@ The Single Posts Loop
     </section>
 <?php the_terms( $post->ID, 'post_tag', '<hr><i class="fas fa-tags"></i> ', ' ', '<br><br>'); ?>
 <?php echo ptibogxivtheme_social()."<br>"; ?> 
-<div class="card bg-light mb-3"><div class="card-body"><div class="row">
-<div class="col-3 col-md-2 text-center"><?php echo get_avatar(get_the_author_meta('ID'),80);?></div><div class="col-9 col-md-10"><h5><?php echo get_the_author(); ?></h5><h6><?php the_author_meta( 'description' ); ?></h6></div>
-</div></div></div>
+<div class="card card-row mb-3">
+  <?php echo get_avatar(get_the_author_meta('ID'),80);?>
+  <div class="card-body">
+    <h4 class="card-title"><?php echo get_the_author(); ?></h4>
+    <p class="card-text"><?php the_author_meta( 'description' ); ?></p>
+    <p class="card-text"><small class="fg-2">Last updated 3 mins ago</small></p>
+  </div>
+</div>
 <?php if(!get_theme_mod( 'ptibogxivtheme_cardcontent' )): ?></div></div><?php endif; ?>
 </article>
   <?php comments_template('/loops/comments.php'); ?>

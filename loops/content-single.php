@@ -31,7 +31,6 @@ The Single Posts Loop
   <div class="card-body">
     <h4 class="card-title"><?php echo get_the_author(); ?></h4>
     <p class="card-text"><?php the_author_meta( 'description' ); ?></p>
-    <p class="card-text"><small class="fg-2">Last updated 3 mins ago</small></p>
   </div>
 </div>
 <?php if(!get_theme_mod( 'ptibogxivtheme_cardcontent' )): ?></div></div><?php endif; ?>

@@ -48,22 +48,22 @@ printf(__('You must be <a href="#" data-bs-toggle="modal" data-bs-target="#Dolic
     </p>
     <?php else : ?>
     <div class="form-floating mb-2">
-      <input type="text" class="form-control" name="author" id="author" placeholder="<?php _e('Your name', 'ptibogxivtheme'); ?>" value="<?php echo esc_attr($comment_author); ?>" <?php if ($req) echo 'aria-required="true" required'; ?>>
       <label for="author"><?php _e('Your name', 'ptibogxivtheme'); if ($req) echo ' <span class="text-muted">' . __('(required)', 'ptibogxivtheme') . '</span>'; ?></label>
-    </div>
+      <input type="text" class="form-control" name="author" id="author" placeholder="<?php _e('Your name', 'ptibogxivtheme'); ?>" value="<?php echo esc_attr($comment_author); ?>" <?php if ($req) echo 'aria-required="true" required'; ?>>
+      </div>
     <div class="form-floating mb-2">
-      <input type="email" class="form-control" name="email" id="email" placeholder="<?php _e('Your email address', 'ptibogxivtheme'); ?>" value="<?php echo esc_attr($comment_author_email); ?>" <?php if ($req) echo 'aria-required="true" required'; ?>>
       <label for="email"><?php _e('Your email address', 'ptibogxivtheme'); if ($req) echo ' <span class="text-muted">' . _e('(required, but will not be published)', 'ptibogxivtheme') . '</span>'; ?></label>
-    </div>
+      <input type="email" class="form-control" name="email" id="email" placeholder="<?php _e('Your email address', 'ptibogxivtheme'); ?>" value="<?php echo esc_attr($comment_author_email); ?>" <?php if ($req) echo 'aria-required="true" required'; ?>>
+      </div>
     <div class="form-floating mb-2">
-    <input type="url" class="form-control" name="url" id="url" placeholder="<?php _e('Your website url', 'ptibogxivtheme'); ?>" value="<?php echo esc_attr($comment_author_url); ?>">
       <label for="url"><?php echo __('Your website', 'ptibogxivtheme') . ' <span class="text-muted">' . __('if you have one (not required)', 'ptibogxivtheme') . '</span>'; ?></label>
-    </div>
+      <input type="url" class="form-control" name="url" id="url" placeholder="<?php _e('Your website url', 'ptibogxivtheme'); ?>" value="<?php echo esc_attr($comment_author_url); ?>">
+      </div>
     <?php endif; ?>
     <div class="form-floating mb-2">
-      <textarea name="comment" class="form-control" id="comment" placeholder="<?php _e('Your comment', 'ptibogxivtheme'); ?>" style="height: 150px" aria-required="true" required></textarea>
       <label for="comment"><i class="fas fa-comment"></i> <?php _e('Message', 'ptibogxivtheme'); ?></label>
-    </div>
+      <textarea name="comment" class="form-control" id="comment" placeholder="<?php _e('Your comment', 'ptibogxivtheme'); ?>" style="height: 150px" aria-required="true" required></textarea>
+      </div>
     <div class="d-grid gap-2"><input name="submit" class="btn btn-secondary" type="submit" id="submit" value="<?php _e('Submit comment', 'ptibogxivtheme'); ?>"></div>
     <?php comment_id_fields(); ?>
     <?php do_action('comment_form', $post->ID); ?>

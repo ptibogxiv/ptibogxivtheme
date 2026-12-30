@@ -26,7 +26,7 @@ if (have_comments()) : ?>
 	  if (comments_open()) :
       echo '<div class="alert theme-info" role="alert">' . __('Be the first to write a comment.', 'ptibogxivtheme') . '</div>';
 		else :
-	    echo '<div class="alert theme-danger" role="alert">' . __('Comments are closed.', 'ptibogxivtheme') . "</div>";
+	    //echo '<div class="alert theme-danger" role="alert">' . __('Comments are closed.', 'ptibogxivtheme') . "</div>";
 		endif;
 	endif;
 ?>

@@ -21,17 +21,15 @@ if (have_comments()) : ?>
 <p class="text-muted">
   <?php paginate_comments_links(); ?>
 </p>
-
 <?php
   else :
 	  if (comments_open()) :
-      echo '<div class="alert alert-info" role="alert">' . __('Be the first to write a comment.', 'ptibogxivtheme') . '</div>';
+      echo '<div class="alert theme-info" role="alert">' . __('Be the first to write a comment.', 'ptibogxivtheme') . '</div>';
 		else :
-	    //echo '<div class="alert alert-danger" role="alert">' . __('Comments are closed.', 'ptibogxivtheme') . "</div>";
+	    echo '<div class="alert theme-danger" role="alert">' . __('Comments are closed.', 'ptibogxivtheme') . "</div>";
 		endif;
 	endif;
 ?>
-
 <?php if (comments_open()) : ?>
 <section id="respond"><div class="card border-light <?php if(!get_theme_mod( 'ptibogxivtheme_shadowcontent' )): ?>shadow-lg<?php endif; ?>" style="<?php echo ptibogxivtheme_gradient(); ?>"><div class="card-body">
   <h3><?php comment_form_title(__('Comment', 'ptibogxivtheme'), __('Responses to %s', 'ptibogxivtheme')); ?></h3>

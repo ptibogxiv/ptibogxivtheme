@@ -1,68 +1,155 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ptibogxiv\n"
-"POT-Creation-Date: 2021-09-06 11:37+0200\n"
-"PO-Revision-Date: 2021-09-06 11:37+0200\n"
+"POT-Creation-Date: 2027-01-02 17:12+0100\n"
+"PO-Revision-Date: 2027-01-02 17:12+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: es_ES\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.0\n"
-"X-Poedit-Basepath: ..\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.10\n"
+"X-Poedit-Basepath: ..\n"
 "X-Poedit-Flags-xgettext: --add-comments=translators:\n"
 "X-Poedit-WPHeader: style.css\n"
 "X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
-"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
-"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-KeywordsList: "
+"__;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-SearchPathExcluded-0: *.js\n"
 
-#: 404.php:26
+#. Theme Name of the plugin/theme
+#: style.css:2
+msgid "ptibogxivtheme"
+msgstr "ptibogxivtheme"
+
+#. Theme URI of the plugin/theme
+#: style.css:3 style.css:6
+msgid "https://ptibogxiv.eu"
+msgstr "https://ptibogxiv.eu"
+
+#. Description of the plugin/theme
+#: style.css:4
+msgid "Bootstrap Starter Theme for WordPress & Doliconnect"
+msgstr "Bootstrap Starter Theme para WordPress & Doliconnect"
+
+#. Author of the plugin/theme
+#: style.css:5
+msgid "ptibogxiv"
+msgstr "ptibogxiv"
+
+#. Template Name of the plugin/theme
+#: page/page-full-home.php:4
+msgid "PleinePageAccueil"
+msgstr "Página completa de inicio"
+
+#. Template Name of the plugin/theme
+#: page/page-full.php:4
+msgid "PleinePage"
+msgstr "PleinePage"
+
+#: 404.php:10 archive-doliproduct.php:10 archive.php:10 category.php:10
+#: functions/setup.php:149 functions/widgets.php:9 index.php:10 page.php:10
+#: search.php:10 single-doliproduct.php:10 single.php:10
+#: taxonomy-doliproduct_category.php:10
+msgid "Left sidebar"
+msgstr "Barra lateral izquierda"
+
+#: 404.php:23
 msgid "Error"
 msgstr "Error"
 
-#: 404.php:27
+#: 404.php:24
 msgid "The page you were looking for does not exist."
 msgstr "La página que estás buscando no existe."
+
+#: 404.php:30 archive-doliproduct.php:30 archive.php:30 category.php:30
+#: functions/setup.php:148 functions/widgets.php:22 index.php:30 page.php:26
+#: search.php:30 single-doliproduct.php:26 single.php:26
+#: taxonomy-doliproduct_category.php:30
+msgid "Right sidebar"
+msgstr "Barra lateral derecha"
+
+#: archive-doliproduct.php:22
+msgid "Shop"
+msgstr "Tienda"
+
+#: archive.php:22
+msgid "Archives"
+msgstr "Archivos"
 
 #: author.php:24
 #, php-format
 msgid "Author %s"
 msgstr "Autor %s"
 
-#: footer.php:7
+#: category.php:22
+msgid "News:"
+msgstr "Noticias:"
+
+#: footer.php:12
 msgid "Payment modes"
 msgstr "Formas de pago"
 
+#: footer.php:12
+msgid "Accepted payment methods"
+msgstr "Formas de pago aceptadas"
+
+#: footer.php:21
+msgid "Visa, Mastercard and American Express"
+msgstr "Visa, Mastercard y American Express"
+
+#: footer.php:22
+msgid "Apple Pay"
+msgstr "Apple Pay"
+
 #: footer.php:23
+msgid "SEPA direct debit"
+msgstr "Adebito directo SEPA"
+
+#: footer.php:24
+msgid "iDEAL"
+msgstr "iDEAL"
+
+#: footer.php:25
+msgid "Bank transfer"
+msgstr "Transferencia bancaria"
+
+#: footer.php:26
+msgid "Cheque"
+msgstr "Cheque"
+
+#: footer.php:28
+msgid "Cash"
+msgstr "Efectivo"
+
+#: footer.php:35
 msgid "Social networks"
 msgstr "Redes sociales"
 
-#: footer.php:62
+#: footer.php:67
 msgid "Resources"
 msgstr "Recursos"
 
-#: footer.php:66 footer.php:119
-msgid "Legal notice"
-msgstr "Aviso legal"
-
-#: footer.php:67
+#: footer.php:70
 msgid "Terms of service"
 msgstr "Términos de servicio"
 
-#: footer.php:69
+#: footer.php:74
 msgid "Kiosk mode ON"
 msgstr "Modo quiosco ACTIVADO"
 
-#: footer.php:86
+#: footer.php:80
 msgid "All rights reserved"
 msgstr "Todos los derechos reservados"
 
-#: footer.php:88
+#: footer.php:80
+msgid "Legal notice"
+msgstr "Aviso legal"
+
+#: footer.php:96
 #, php-format
 msgid ""
 "Designed with <i class=\"fas fa-heart text-danger\"></i> by <b>%s</b> and "
@@ -71,410 +158,336 @@ msgstr ""
 "Diseñado con <i class=\"fas fa-heart text-danger\"></i> por <b>%s</b> y "
 "alojado con <i class=\"fas fa-leaf text-success\"></i> por <b>%s</b>"
 
-#: footer.php:90
+#: footer.php:105
 #, php-format
 msgid "Designed with <i class=\"fas fa-heart text-danger\"></i> by <b>%s</b>"
 msgstr "Diseñado con <i class=\"fas fa-heart text-danger\"></i> por <b>%s</b>"
 
-#: footer.php:97 header.php:80
-msgid "Choose language"
-msgstr "Elija el idioma"
+#: footer.php:115
+msgid "Quick navigation"
+msgstr "Navegación rápida"
 
-#: footer.php:101 header.php:99 header.php:101
-msgid "Sign in"
-msgstr "Registrarse"
+#: footer.php:117
+msgid "Bottom menu"
+msgstr "Menu Inferior"
 
-#: footer.php:104 footer.php:106 header.php:86
+#: footer.php:118
+msgid "Toggle navigation"
+msgstr "Cambiar modo de Navegación"
+
+#: footer.php:119 header.php:66
+msgid "Menu"
+msgstr "Menú"
+
+#: footer.php:121
+msgid "Home"
+msgstr "Inicio"
+
+#: footer.php:125 header.php:90
+#, php-format
+msgid "Cart, %s item"
+msgid_plural "Cart, %s items"
+msgstr[0] "Cesta, %s artículo"
+msgstr[1] "Cesta, %s artículos"
+
+#: footer.php:130 footer.php:132
+msgid "Cart"
+msgstr "Carro"
+
+#: functions.php:185
+msgid "Social sharing"
+msgstr "Intercambio social"
+
+#: functions.php:187
+msgid "Share by email"
+msgstr "Compartir por correo electrónico"
+
+#: functions.php:188
+msgid "Share on Facebook"
+msgstr "Compartir en Facebook"
+
+#: functions.php:189
+msgid "Share on X"
+msgstr "Compartir en X"
+
+#: functions.php:190
+msgid "Share on LinkedIn"
+msgstr "Compartir en LinkedIn"
+
+#: functions.php:191
+msgid "Share on Pinterest"
+msgstr "Compartir en Pinterest"
+
+#: functions.php:204 functions.php:223
 msgid "My account"
 msgstr "Mi cuenta"
 
-#: footer.php:107 header.php:89
-msgid "Basket"
-msgstr "Cesta"
+#: functions.php:208
+msgid "My account menu"
+msgstr "Menú de mi cuenta"
 
-#: footer.php:109 header.php:93
-msgid "Sign out"
+#: functions.php:222
+msgid "Welcome"
+msgstr "Bienvenido"
+
+#: functions.php:227
+msgid "Dolibarr"
+msgstr "Dolibarr"
+
+#: functions.php:231
+msgid "Administration"
+msgstr "Administración"
+
+#: functions.php:234 loops/comments.php:67
+msgid "Logout"
 msgstr "Cerrar sesión"
 
-#: footer.php:122
-msgid "Editor"
-msgstr "Editor"
-
-#: footer.php:148
-msgid "Responsible for publishing"
-msgstr "Responsable de la publicación"
-
-#: footer.php:150
-msgid "Design"
-msgstr "Diseño"
-
-#: footer.php:155
-msgid "Hosting"
-msgstr "Hospedaje"
-
-#: functions.php:177
-msgid "year"
-msgstr "año"
-
-#: functions.php:177
-msgid "years"
-msgstr "años"
-
-#: functions.php:178
-msgid "month"
-msgstr "mes"
-
-#: functions.php:178
-msgid "months"
-msgstr "meses"
-
-#: functions.php:179
-msgid "week"
-msgstr "semana"
-
-#: functions.php:179
-msgid "weeks"
-msgstr "semanas"
-
-#: functions.php:180
-msgid "day"
-msgstr "día"
-
-#: functions.php:180
-msgid "days"
-msgstr "días"
-
-#: functions.php:181
-msgid "hour"
-msgstr "hora"
-
-#: functions.php:181
-msgid "hours"
-msgstr "horas"
-
-#: functions.php:182
-msgid "minute"
-msgstr "minuto"
-
-#: functions.php:182
-msgid "minutes"
-msgstr "minutos"
-
-#: functions.php:183
-msgid "second"
-msgstr "segundo"
-
-#: functions.php:183 functions.php:223
-msgid "seconds"
-msgstr "segundos"
-
-#: functions.php:200
+#: functions.php:278
 msgid "sometime"
 msgstr "algun tiempo"
 
-#: functions.php:226
+#: functions.php:282
 #, php-format
 msgid "%s ago"
 msgstr "%s hace"
 
-#: functions/feedback.php:26
-msgid "at"
-msgstr "en"
+#: functions/feedback.php:19
+#, php-format
+msgid "%1$s at %2$s"
+msgstr "%1$s en %2$s"
 
-#: functions/feedback.php:28
+#: functions/feedback.php:21
 msgid "Your comment is awaiting moderation."
 msgstr "Tu comentario está esperando ser moderado."
 
-#: functions/feedback.php:39
+#: functions/feedback.php:32
 msgid "Edit"
 msgstr "Editar"
 
-#: functions/index-pagination.php:29
-msgid "<i class=\"fas fa-angle-left\"></i> Newer"
-msgstr "< i class = \"fas fa-angulo-izquierda\" > </i> más reciente"
+#: functions/index-pagination.php:16
+msgid "Newer posts"
+msgstr "Nuevas entradas"
 
-#: functions/index-pagination.php:31
-msgid "Older <i class=\"fas fa-angle-right\"></i>"
-msgstr "< i class = \"fas fa-angulo-derecha\" > </i>"
+#: functions/index-pagination.php:17
+msgid "Older posts"
+msgstr "Entradas antiguas"
 
-#: functions/navbar.php:59
+#: functions/index-pagination.php:23
+msgid "Posts navigation"
+msgstr "Navegación de Entradas"
+
+#: functions/navbar.php:81
 msgid "Navbar"
 msgstr "Navbar"
 
-#: functions/search-widget.php:4
+#: functions/search-widget.php:6 navbar-search.php:10
+msgid "Site search"
+msgstr "Búsqueda en el sitio"
+
+#: functions/search-widget.php:8 navbar-search.php:12
+msgid "Search for:"
+msgstr "Buscar:"
+
+#: functions/search-widget.php:9
 msgid "Your search"
 msgstr "Tu búsqueda"
 
-#: functions/setup.php:23
+#: functions/search-widget.php:10 navbar-search.php:14
+msgid "Search"
+msgstr "Búsqueda"
+
+#: functions/setup.php:31
 msgid "Read more"
 msgstr "Leer más"
 
-#: functions/setup.php:40
+#: functions/setup.php:62
 msgid "Theme Layout Settings"
 msgstr "Configuración de diseño de tema"
 
-#: functions/setup.php:42
+#: functions/setup.php:64
 msgid "Container width and sidebar defaults"
 msgstr "Valores por defecto de ancho y SideBar del contenedor"
 
-#: functions/setup.php:57
+#: functions/setup.php:70
 msgid "Container Width"
 msgstr "Ancho del Contenedor"
 
-#: functions/setup.php:58
+#: functions/setup.php:71
 msgid "Choose between Bootstrap's container and container-fluid"
 msgstr "Elija entre el envase del bootstrap y el líquido del contenedor"
 
-#: functions/setup.php:63
+#: functions/setup.php:75
 msgid "Fixed width container"
 msgstr "Contenedor de ancho fijo"
 
-#: functions/setup.php:64
+#: functions/setup.php:76
 msgid "Full width container"
 msgstr "Contenedor de ancho completo"
 
-#: functions/setup.php:81
+#: functions/setup.php:80
 msgid "Css scheme"
 msgstr "Esquema CSS"
 
-#: functions/setup.php:82 functions/setup.php:130 functions/setup.php:279
-msgid "Choose between scheme"
-msgstr "Elegir entre esquema"
+#: functions/setup.php:81
+msgid "Bootstrap 6 default scheme"
+msgstr "Esquema predeterminado de Bootstrap 6"
 
-#: functions/setup.php:87
-msgid "Default"
-msgstr "Por defecto"
-
-#: functions/setup.php:88
-msgid "Cerulean"
-msgstr "Cerúleo"
-
-#: functions/setup.php:89
-msgid "Cosmo"
-msgstr "Cosmo"
-
-#: functions/setup.php:90
-msgid "Cyborg"
-msgstr "Cyborg"
-
-#: functions/setup.php:91
-msgid "Darkly"
-msgstr "Darkly"
-
-#: functions/setup.php:92
-msgid "Flatly"
-msgstr "Flatly"
-
-#: functions/setup.php:93
-msgid "Journal"
-msgstr "Diario"
-
-#: functions/setup.php:94
-msgid "Litera"
-msgstr "Litera"
-
-#: functions/setup.php:95
-msgid "Lumen"
-msgstr "Lumen"
-
-#: functions/setup.php:96
-msgid "Lux"
-msgstr "Lux"
-
-#: functions/setup.php:97
-msgid "Materia"
-msgstr "Materia"
-
-#: functions/setup.php:98
-msgid "Minty"
-msgstr "Minty"
-
-#: functions/setup.php:99
-msgid "Morph"
-msgstr "Morph"
-
-#: functions/setup.php:100
-msgid "Pulse"
-msgstr "Pulso"
-
-#: functions/setup.php:101
-msgid "Quartz"
-msgstr "Quartz"
-
-#: functions/setup.php:102
-msgid "Sandstone"
-msgstr "Arenisca"
-
-#: functions/setup.php:103
-msgid "Simplex"
-msgstr "Simplex"
-
-#: functions/setup.php:104
-msgid "Sketchy"
-msgstr "Incompleto"
-
-#: functions/setup.php:105
-msgid "Slate"
-msgstr "Pizarra"
-
-#: functions/setup.php:106
-msgid "Solar"
-msgstr "Solar"
-
-#: functions/setup.php:107
-msgid "Spacelab"
-msgstr "Spacelab"
-
-#: functions/setup.php:108
-msgid "Superhero"
-msgstr "Superhéroe"
-
-#: functions/setup.php:109
-msgid "United"
-msgstr "Comisionado de Educación"
-
-#: functions/setup.php:110
-msgid "Vapor"
-msgstr "Vapor"
-
-#: functions/setup.php:111
-msgid "Yeti"
-msgstr "Yeti"
-
-#: functions/setup.php:112
-msgid "Zephyr"
-msgstr "Zephyr"
-
-#: functions/setup.php:129
+#: functions/setup.php:115
 msgid "Navbar Color scheme"
 msgstr "Esquema de color de Navbar"
 
-#: functions/setup.php:136 functions/setup.php:286
+#: functions/setup.php:116 functions/setup.php:233
+msgid "Choose between scheme"
+msgstr "Elegir entre esquema"
+
+#: functions/setup.php:120 functions/setup.php:239
 msgid "Light scheme"
 msgstr "Esquema de luz"
 
-#: functions/setup.php:137 functions/setup.php:287
+#: functions/setup.php:121 functions/setup.php:240
 msgid "Dark scheme"
 msgstr "Esquema oscuro"
 
-#: functions/setup.php:138 functions/setup.php:288
+#: functions/setup.php:122 functions/setup.php:241
 msgid "Primary scheme"
 msgstr "Esquema primario"
 
-#: functions/setup.php:139 functions/setup.php:289
+#: functions/setup.php:123 functions/setup.php:242
 msgid "Secondary scheme"
 msgstr "Esquema secundario"
 
-#: functions/setup.php:140 functions/setup.php:290
+#: functions/setup.php:124 functions/setup.php:243
 msgid "Info scheme"
 msgstr "Esquema de información"
 
-#: functions/setup.php:141 functions/setup.php:291
+#: functions/setup.php:125 functions/setup.php:244
 msgid "Success scheme"
 msgstr "Esquema de éxito"
 
-#: functions/setup.php:142 functions/setup.php:292
+#: functions/setup.php:126 functions/setup.php:245
 msgid "Warning scheme"
 msgstr "Esquema de advertencia"
 
-#: functions/setup.php:143 functions/setup.php:293
+#: functions/setup.php:127 functions/setup.php:246
 msgid "Danger scheme"
 msgstr "Esquema de peligro"
 
-#: functions/setup.php:160
+#: functions/setup.php:131
 msgid "Home brand style"
 msgstr "Estilo de marca de casa"
 
-#: functions/setup.php:161
+#: functions/setup.php:132
 msgid "Choose between style of home button"
 msgstr "Elija entre el estilo del botón de inicio"
 
-#: functions/setup.php:166
+#: functions/setup.php:136
 msgid "Brand only"
 msgstr "Sólo marca"
 
-#: functions/setup.php:167
+#: functions/setup.php:137
 msgid "Logo only"
 msgstr "Sólo logotipo"
 
-#: functions/setup.php:168
+#: functions/setup.php:138
 msgid "Brand & logo"
 msgstr "Marca y logotipo"
 
-#: functions/setup.php:169
+#: functions/setup.php:139
 msgid "Generic Home"
 msgstr "Hogar Genérico"
 
-#: functions/setup.php:186
+#: functions/setup.php:143
 msgid "Sidebar Positioning"
 msgstr "Posicionamiento de la barra lateral"
 
-#: functions/setup.php:187
+#: functions/setup.php:144
 msgid ""
 "Set sidebar's default position. Can either be: right, left, both or none."
 msgstr ""
 "Establezca la posición predeterminada de la barra lateral. Puede ser: "
 "derecha, izquierda, ambas o ninguna."
 
-#: functions/setup.php:192 functions/widgets.php:22
-msgid "Right sidebar"
-msgstr "Barra lateral derecha"
-
-#: functions/setup.php:193 functions/widgets.php:9
-msgid "Left sidebar"
-msgstr "Barra lateral izquierda"
-
-#: functions/setup.php:194
+#: functions/setup.php:150
 msgid "Left & Right sidebars"
 msgstr "Barras laterales izquierda y derecha"
 
-#: functions/setup.php:195
+#: functions/setup.php:151
 msgid "No sidebar"
 msgstr "Sin barra lateral"
 
-#: functions/setup.php:212
+#: functions/setup.php:155
 msgid "Carousel / Favorite image"
 msgstr "Carrusel / Imagen favorita"
 
-#: functions/setup.php:213
+#: functions/setup.php:156
 msgid "Set carousel / image"
 msgstr "El área del widget Caroussel"
 
-#: functions/setup.php:218
+#: functions/setup.php:160
 msgid "Carousel and images on every pages"
 msgstr "Carrusel e imágenes en cada página"
 
-#: functions/setup.php:219
+#: functions/setup.php:161
 msgid "Only image on pages"
 msgstr "Sólo imagen en las páginas"
 
-#: functions/setup.php:220
+#: functions/setup.php:162
 msgid "Only carousel and images on posts"
 msgstr "Sólo carrusel e imágenes en las publicaciones"
 
-#: functions/setup.php:221
+#: functions/setup.php:163
 msgid "No carousel or images"
 msgstr "Sin carrusel ni imágenes"
 
-#: functions/setup.php:234
+#: functions/setup.php:194
 msgid "Restore the native admin bar"
 msgstr "Restaurar la barra de administración nativa"
 
-#: functions/setup.php:247
+#: functions/setup.php:195
 msgid "Remove the shadow of content box"
 msgstr "Eliminar la sombra del cuadro de contenido"
 
-#: functions/setup.php:260
+#: functions/setup.php:196
 msgid "Remove the card of content box"
 msgstr "Eliminar la sombra del cuadro de contenido"
 
-#: functions/setup.php:278
+#: functions/setup.php:232
 msgid "Networkbar Color scheme"
 msgstr "Esquema de color de la barra de red"
 
-#: functions/setup.php:285
+#: functions/setup.php:238
 msgid "Not active"
 msgstr "Inactivo"
+
+#: functions/split-post-pagination.php:77
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr "Página %1$s de %2$s"
+
+#: functions/split-post-pagination.php:81
+msgid "Page navigation"
+msgstr "Navegación de páginas"
+
+#: functions/split-post-pagination.php:88
+msgid "First page"
+msgstr "Primera página"
+
+#: functions/split-post-pagination.php:95
+msgid "Previous page"
+msgstr "Página anterior"
+
+#: functions/split-post-pagination.php:109
+#, php-format
+msgid "Page %s"
+msgstr "Página %s"
+
+#: functions/split-post-pagination.php:118
+msgid "Next page"
+msgstr "Página siguiente"
+
+#: functions/split-post-pagination.php:125
+msgid "Last page"
+msgstr "Última página"
 
 #: functions/widgets.php:11
 msgid "The left sidebar widget area"
@@ -516,63 +529,89 @@ msgstr "Caroussel"
 msgid "The caroussel widget area"
 msgstr "El área del widget Caroussel"
 
-#: header.php:35
-msgid "Contact us"
-msgstr "Contáctenos"
+#: header.php:37
+msgid "Primary navigation"
+msgstr "Navegación primaria"
 
-#: header.php:142
-msgid "Post on"
-msgstr "Publicar en"
+#: header.php:64
+msgid "Navigation"
+msgstr "Navegación"
 
-#: lib/plugin-update-checker/Puc/v4p4/Plugin/UpdateChecker.php:395
-msgid "Check for updates"
-msgstr "Buscar actualizaciones"
+#: header.php:67
+msgid "Close"
+msgstr "Cerrar"
 
-#: lib/plugin-update-checker/Puc/v4p4/Plugin/UpdateChecker.php:432
+#: header.php:84
+msgid "Choose language"
+msgstr "Elija el idioma"
+
+#: index.php:22
+msgid "News"
+msgstr "Noticias"
+
+#: lib/plugin-update-checker/Puc/v5p7/Plugin/Ui.php:56
 msgid "View details"
 msgstr "Ver detalles"
 
-#: lib/plugin-update-checker/Puc/v4p4/Plugin/UpdateChecker.php:455
+#: lib/plugin-update-checker/Puc/v5p7/Plugin/Ui.php:79
 #, php-format
 msgid "More information about %s"
 msgstr "Mas información sobre %s"
 
-#: lib/plugin-update-checker/Puc/v4p4/Plugin/UpdateChecker.php:548
+#: lib/plugin-update-checker/Puc/v5p7/Plugin/Ui.php:130
+msgid "Check for updates"
+msgstr "Buscar actualizaciones"
+
+#: lib/plugin-update-checker/Puc/v5p7/Plugin/Ui.php:217
 #, php-format
 msgctxt "the plugin title"
 msgid "The %s plugin is up to date."
 msgstr "El plugin %s está actualizado."
 
-#: lib/plugin-update-checker/Puc/v4p4/Plugin/UpdateChecker.php:550
+#: lib/plugin-update-checker/Puc/v5p7/Plugin/Ui.php:219
 #, php-format
 msgctxt "the plugin title"
 msgid "A new version of the %s plugin is available."
 msgstr "Una nueva versión del %s plugin está disponible."
 
-#: lib/plugin-update-checker/Puc/v4p4/Plugin/UpdateChecker.php:552
+#: lib/plugin-update-checker/Puc/v5p7/Plugin/Ui.php:221
 #, php-format
 msgctxt "the plugin title"
 msgid "Could not determine if updates are available for %s."
 msgstr "No podemos determinar si existen actualizaciones de %s."
 
-#: lib/plugin-update-checker/Puc/v4p4/Plugin/UpdateChecker.php:558
+#: lib/plugin-update-checker/Puc/v5p7/Plugin/Ui.php:227
 #, php-format
 msgid "Unknown update checker status \"%s\""
 msgstr "Estado de actualización desconocido \"%s\""
 
-#: lib/plugin-update-checker/Puc/v4p4/Vcs/PluginUpdateChecker.php:98
+#: lib/plugin-update-checker/Puc/v5p7/Vcs/PluginUpdateChecker.php:113
 msgid "There is no changelog available."
 msgstr "No hay changelog disponible."
 
-#: lib/wp-package-updater/class-wp-package-updater.php:204
+#: lib/updatepulse-updater/class-updatepulse-updater.php:382
+#: lib/updatepulse-updater/class-updatepulse-updater.php:996
+msgid "Deactivate"
+msgstr "Desactivar"
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:389
+#: lib/updatepulse-updater/class-updatepulse-updater.php:993
+msgid "Deactivation is possible after:"
+msgstr "La desactivación es posible tras:"
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:398
+msgid "An undefined error occurred while activating the license."
+msgstr "Se ha producido un error no especificado al activar la licencia."
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:614
 msgid "Sorry, you are not allowed to access this page."
 msgstr "Lo siento, no tienes permiso para acceder a esta página."
 
-#: lib/wp-package-updater/class-wp-package-updater.php:251
+#: lib/updatepulse-updater/class-updatepulse-updater.php:618
 msgid "Theme License - "
 msgstr "Licencia temática -"
 
-#: lib/wp-package-updater/class-wp-package-updater.php:406
+#: lib/updatepulse-updater/class-updatepulse-updater.php:881
 msgid ""
 "Unexpected Error! The query to retrieve the license data returned a "
 "malformed response."
@@ -580,11 +619,11 @@ msgstr ""
 "Error inesperado! La consulta para recuperar los datos de licencia devolvió "
 "una respuesta con formato incorrecto."
 
-#: lib/wp-package-updater/class-wp-package-updater.php:424
-msgid "The license is already in use for this domain."
-msgstr "La licencia ya está en uso para este dominio."
+#: lib/updatepulse-updater/class-updatepulse-updater.php:902
+msgid "The license is already activated for this domain."
+msgstr "La licencia ya está activada para este dominio."
 
-#: lib/wp-package-updater/class-wp-package-updater.php:427
+#: lib/updatepulse-updater/class-updatepulse-updater.php:910
 msgid ""
 "The license has reached the maximum number of activations and cannot be "
 "activated for this domain."
@@ -592,21 +631,15 @@ msgstr ""
 "La licencia ha alcanzado el número máximo de activaciones y no se puede "
 "activar para este dominio."
 
-#: lib/wp-package-updater/class-wp-package-updater.php:433
-msgid "The license is already inactive for this domain."
-msgstr "La licencia ya está inactiva para este dominio."
+#: lib/updatepulse-updater/class-updatepulse-updater.php:915
+msgid "The license is already deactivated for this domain."
+msgstr "La licencia ya está desactivada para este dominio."
 
-#. translators: the license expiry date
-#: lib/wp-package-updater/class-wp-package-updater.php:444
-#, php-format
-msgid "The license expired on %s and needs to be renewed to be updated."
-msgstr "La licencia expiró en %s y debe renovarse para actualizarse."
+#: lib/updatepulse-updater/class-updatepulse-updater.php:925
+msgid "The license may not be deactivated yet."
+msgstr "Es posible que la licencia aún no se haya desactivado."
 
-#: lib/wp-package-updater/class-wp-package-updater.php:448
-msgid "The license expired and needs to be renewed to be updated."
-msgstr "La licencia expiró y debe renovarse para actualizarse."
-
-#: lib/wp-package-updater/class-wp-package-updater.php:454
+#: lib/updatepulse-updater/class-updatepulse-updater.php:933
 msgid ""
 "The license is blocked and cannot be updated anymore. Please use another "
 "license key."
@@ -614,21 +647,31 @@ msgstr ""
 "La licencia está bloqueada y ya no se puede actualizar. Utilice otra clave "
 "de licencia."
 
-#: lib/wp-package-updater/class-wp-package-updater.php:460
+#: lib/updatepulse-updater/class-updatepulse-updater.php:936
 msgid ""
-"The license has not been activated and its status is stil pending. Please "
+"The license has not been activated and its status is still pending. Please "
 "try again or use another license key."
 msgstr ""
-"La licencia no se ha activado y su estado está pendiente. Inténtelo de nuevo "
-"o utilice otra clave de licencia."
+"La licencia no se ha activado y su estado sigue pendiente. Inténtalo de "
+"nuevo o utiliza otra clave de licencia."
 
-#: lib/wp-package-updater/class-wp-package-updater.php:466
+#: lib/updatepulse-updater/class-updatepulse-updater.php:939
 msgid "The provided license key is invalid. Please use another license key."
 msgstr ""
 "La clave de licencia proporcionada no es válida. Utilice otra clave de "
 "licencia."
 
-#: lib/wp-package-updater/class-wp-package-updater.php:469
+#. translators: the license expiry date
+#: lib/updatepulse-updater/class-updatepulse-updater.php:949
+#, php-format
+msgid "The license expired on %s and needs to be renewed to be updated."
+msgstr "La licencia expiró en %s y debe renovarse para actualizarse."
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:953
+msgid "The license expired and needs to be renewed to be updated."
+msgstr "La licencia expiró y debe renovarse para actualizarse."
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:960
 msgid ""
 "The provided license key does not appear to be valid. Please use another "
 "license key."
@@ -636,7 +679,7 @@ msgstr ""
 "La clave de licencia proporcionada no parece ser válida. Utilice otra clave "
 "de licencia."
 
-#: lib/wp-package-updater/class-wp-package-updater.php:473
+#: lib/updatepulse-updater/class-updatepulse-updater.php:965
 msgid ""
 "An active license is required to update the plugin. Please provide a valid "
 "license key in Plugins > Installed Plugins."
@@ -644,7 +687,7 @@ msgstr ""
 "Se requiere una licencia activa para actualizar el plugin. Proporcione una "
 "clave de licencia válida en Plugins > Plugins Installed Plugins."
 
-#: lib/wp-package-updater/class-wp-package-updater.php:475
+#: lib/updatepulse-updater/class-updatepulse-updater.php:967
 msgid ""
 "An active license is required to update the theme. Please provide a valid "
 "license key in Appearence > Theme License."
@@ -652,232 +695,186 @@ msgstr ""
 "Se requiere una licencia activa para actualizar el tema. Proporcione una "
 "clave de licencia válida en Appearence > Theme License."
 
-#: lib/wp-package-updater/class-wp-package-updater.php:481
+#: lib/updatepulse-updater/class-updatepulse-updater.php:972
+msgid "An unexpected error has occured."
+msgstr "Un error inesperado ha ocurrido."
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:978
 msgid ""
 "An unexpected error has occured. Please try again. If the problem persists, "
-"please contact the author of the plugin."
+"please contact support."
 msgstr ""
-"Se ha producido un error inesperado. Por favor, inténtelo de nuevo. Si el "
-"problema persiste, póngase en contacto con el autor del complemento."
+"Se ha producido un error inesperado. Inténtalo de nuevo. Si el problema "
+"persiste, ponte en contacto con el servicio de asistencia."
 
-#: lib/wp-package-updater/class-wp-package-updater.php:483
-msgid ""
-"An unexpected error has occured. Please try again. If the problem persists, "
-"please contact the author of the theme."
-msgstr ""
-"Se ha producido un error inesperado. Por favor, inténtelo de nuevo. Si el "
-"problema persiste, póngase en contacto con el autor del tema."
-
-#: lib/wp-package-updater/templates/license-form.php:6
+#: lib/updatepulse-updater/templates/license-form.php:6
 msgid "Current license key:"
 msgstr "Clave de licencia actual:"
 
-#: lib/wp-package-updater/templates/license-form.php:9
-msgid "License key to change:"
-msgstr "Clave de licencia para cambiar:"
+#: lib/updatepulse-updater/templates/license-form.php:9
+msgid "License key:"
+msgstr "Clave de Licencia:"
 
-#: loops/comments.php:8
+#: lib/updatepulse-updater/templates/license-form.php:11
+msgid "Activate"
+msgstr "Activar"
+
+#: loops/comments.php:9
 msgid "This post is password protected. Enter the password to view comments."
 msgstr ""
 "Este mensaje está protegido con contraseña. Introduzca la contraseña para "
 "ver los comentarios."
 
-#: loops/comments.php:28
+#: loops/comments.php:20
+#, php-format
+msgid "%s response"
+msgid_plural "%s responses"
+msgstr[0] "%s respuesta"
+msgstr[1] "%s respuestas"
+
+#: loops/comments.php:29
+msgid "Comment pages"
+msgstr "Páginas de comentarios"
+
+#: loops/comments.php:37
 msgid "Be the first to write a comment."
 msgstr "Se el primero en escribir un comentario."
 
-#: loops/comments.php:37 loops/comments.php:66 loops/comments.php:67
-msgid "Your comment"
-msgstr "Tu comentario"
+#: loops/comments.php:45
+msgid "Comment"
+msgstr "Comentario"
 
-#: loops/comments.php:37
+#: loops/comments.php:45
 #, php-format
 msgid "Responses to %s"
 msgstr "Respuestas a %s"
 
-#: loops/comments.php:41
-msgid ""
-"You must be <a href=\"#\" data-bs-toggle=\"modal\" data-bs-target="
-"\"#DoliconnectLogin\">logged in</a> to post a comment."
-msgstr ""
-"Debe <a href=\"#\" data-bs-toggle=\"modal\" data-bs-target="
-"\"#DoliconnectLogin\">haber iniciado sesión</a> para publicar un comentario."
-
-#: loops/comments.php:42
+#: loops/comments.php:51
 #, php-format
 msgid "You must be <a href=\"%s\">logged in</a> to post a comment."
 msgstr "Debe estar <a href=\"%s\"> conectado </a> para publicar un comentario."
 
-#: loops/comments.php:47 loops/comments.php:48
+#: loops/comments.php:61
 msgid "Logged in as"
 msgstr "Conectado como"
 
-#: loops/comments.php:49
-msgid "Log out of this account"
-msgstr "Salir de esta cuenta"
-
-#: loops/comments.php:49
-msgid "Logout"
-msgstr "Cerrar sesión"
-
-#: loops/comments.php:53 loops/comments.php:54
+#: loops/comments.php:71 loops/comments.php:72
 msgid "Your name"
 msgstr "Tu nombre"
 
-#: loops/comments.php:53
+#: loops/comments.php:71
 msgid "(required)"
 msgstr "(requerido)"
 
-#: loops/comments.php:57 loops/comments.php:58
+#: loops/comments.php:75 loops/comments.php:76
 msgid "Your email address"
 msgstr "Tu correo electrónico"
 
-#: loops/comments.php:57
+#: loops/comments.php:75
 msgid "(required, but will not be published)"
 msgstr "(obligatorio, pero no será publicado)"
 
-#: loops/comments.php:61
+#: loops/comments.php:79
 msgid "Your website"
 msgstr "Tu Sitio WEB"
 
-#: loops/comments.php:61
+#: loops/comments.php:79
 msgid "if you have one (not required)"
 msgstr "si tienes uno (no obligatorio)"
 
-#: loops/comments.php:62
+#: loops/comments.php:80
 msgid "Your website url"
 msgstr "La dirección de tu web"
 
-#: loops/comments.php:69
+#: loops/comments.php:84
+msgid "Message"
+msgstr "Mensaje"
+
+#: loops/comments.php:85
+msgid "Your comment"
+msgstr "Tu comentario"
+
+#: loops/comments.php:87
 msgid "Submit comment"
 msgstr "Enviar comentario"
+
+#: loops/content-doliproduct.php:15
+msgid "Edit this item"
+msgstr "Editar este elemento"
+
+#: loops/content-doliproduct.php:17 loops/content-single.php:18
+msgid "By"
+msgstr "Por"
+
+#: loops/content-doliproduct.php:23 loops/content-single.php:24
+#, php-format
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s comentario"
+msgstr[1] "%s comentarios"
+
+#: loops/content-doliproduct.php:38 loops/content-single.php:39
+msgid "About the author"
+msgstr "Sobre el autor"
+
+#: loops/content-doliproductlist.php:16
+#, php-format
+msgid "View %s"
+msgstr "Ver %s"
+
+#: loops/content-doliproductlist.php:30 loops/content.php:29
+msgid "Previous"
+msgstr "Anterior"
+
+#: loops/content-doliproductlist.php:32 loops/content.php:31
+msgid "Next"
+msgstr "Siguiente"
+
+#: loops/content-full.php:12 loops/content-page.php:11
+msgid "Edit this page"
+msgstr "Editar esta página"
 
 #: loops/content-search.php:19
 msgid "Sorry, your search yielded no results."
 msgstr "Disculpa, tu búsqueda no tenido ningún resultado."
 
-#: loops/content-single.php:13
-msgid "By"
-msgstr "Por"
+#: loops/content-single.php:16
+msgid "Edit this post"
+msgstr "Editar esta publicación"
 
-#: loops/content.php:19
+#: loops/content.php:16
+#, php-format
+msgid "Read %s"
+msgstr "Leer %s"
+
+#: loops/content.php:20
 msgid "Post"
 msgstr "Entrada"
 
-#: loops/content.php:19
+#: loops/content.php:20
 msgid "No comments yet"
 msgstr "No hay comentarios aún"
 
-#: loops/content.php:19
+#: loops/content.php:20
 msgid "1 comment"
 msgstr "1 comentario"
 
-#: loops/content.php:19
+#: loops/content.php:20
+msgid "% comments"
+msgstr "% comentarios"
+
+#: loops/content.php:20
 msgid "Comments are off"
 msgstr "Los comentarios están deshabilitados"
 
-#: loops/content.php:28
-msgid "Previous"
-msgstr "Anterior"
+#: navbar-search.php:13
+msgid "Search..."
+msgstr "Buscar..."
 
-#: loops/content.php:30
-msgid "Next"
-msgstr "Siguiente"
-
-#: navbar-search.php:12
-msgctxt "ptibogxivtheme"
-msgid "Search"
-msgstr "Buscar"
-
-#: search.php:25
+#: search.php:22
 msgid "Search Results for"
 msgstr "Resultados de búsqueda para"
 
-#. Theme Name of the plugin/theme
-msgid "ptibogxivtheme"
-msgstr "ptibogxivtheme"
-
-#. Theme URI of the plugin/theme
-msgid "https://www.ptibogxiv.net/en"
-msgstr "https://www.ptibogxiv.net/es"
-
-#. Description of the plugin/theme
-msgid "Bootstrap Starter Theme for WordPress & Doliconnect"
-msgstr "Bootstrap Starter Theme para WordPress & Doliconnect"
-
-#. Author of the plugin/theme
-msgid "ptibogxiv"
-msgstr "ptibogxiv"
-
-#. Author URI of the plugin/theme
-msgid "https://www.ptibogxiv.net"
-msgstr "https://www.ptibogxiv.net/es"
-
-#~ msgid "Go to basket"
-#~ msgstr "Ir a la cesta"
-
-#~ msgid "Hosting & Theme by"
-#~ msgstr "Hosting & Theme por"
-
-#~ msgid "Theme by"
-#~ msgstr "Tema por"
-
-#~ msgid "Privacy"
-#~ msgstr "Privacidad"
-
-#~ msgid "Change language"
-#~ msgstr "Cambiar lenguaje"
-
-#~ msgid "Loading"
-#~ msgstr "Cargando"
-
-#~ msgid "Title:"
-#~ msgstr "Título:"
-
-#~ msgid "Comments are closed for this post."
-#~ msgstr "Los comentarios están cerrados para este post."
-
-#~ msgid "About"
-#~ msgstr "Acerca de"
-
-#~ msgid "Our websites"
-#~ msgstr "Nuestros sitios web"
-
-#~ msgid "on"
-#~ msgstr "En"
-
-#~ msgid "Search"
-#~ msgstr "Búsqueda"
-
-#~ msgid "Login"
-#~ msgstr "Login"
-
-#~ msgid "Share"
-#~ msgstr "Compartir"
-
-#~ msgid "Continue reading"
-#~ msgstr "Continuar leyendo"
-
-#~ msgid "Cart"
-#~ msgstr "Carro"
-
-#~ msgid "Log out"
-#~ msgstr "Cerrar sesión"
-
-#~ msgid "Feedback"
-#~ msgstr "Comentarios"
-
-#~ msgid "None"
-#~ msgstr "Ninguno"
-
-#~ msgid "Filed under"
-#~ msgstr "Archivado en"
-
-#~ msgid "post on"
-#~ msgstr "publicar en"
-
-#~ msgid "Sidebar"
-#~ msgstr "Barra lateral"
-
-#~ msgid "Choose between color scheme"
-#~ msgstr "Elegir entre combinación de colores"
+#: taxonomy-doliproduct_category.php:22
+msgid "Category :"
+msgstr "Categoría:"

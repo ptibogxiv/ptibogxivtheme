@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ptibogxiv\n"
-"POT-Creation-Date: 2025-08-13 20:23+0200\n"
-"PO-Revision-Date: 2025-08-13 20:24+0200\n"
+"POT-Creation-Date: 2027-01-02 17:12+0100\n"
+"PO-Revision-Date: 2027-01-02 17:13+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: nl_BE\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Poedit 3.10\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-Flags-xgettext: --add-comments=translators:\n"
 "X-Poedit-WPHeader: style.css\n"
@@ -20,6 +20,43 @@ msgstr ""
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-SearchPathExcluded-0: *.js\n"
 
+#. Theme Name of the plugin/theme
+#: style.css:2
+msgid "ptibogxivtheme"
+msgstr "ptibogxivtheme"
+
+#. Theme URI of the plugin/theme
+#: style.css:3 style.css:6
+msgid "https://ptibogxiv.eu"
+msgstr "https://ptibogxiv.eu"
+
+#. Description of the plugin/theme
+#: style.css:4
+msgid "Bootstrap Starter Theme for WordPress & Doliconnect"
+msgstr "Bootstrap Starter Thema voor WordPress & Doliconnect"
+
+#. Author of the plugin/theme
+#: style.css:5
+msgid "ptibogxiv"
+msgstr "ptibogxiv"
+
+#. Template Name of the plugin/theme
+#: page/page-full-home.php:4
+msgid "PleinePageAccueil"
+msgstr "PleinePageAccueil"
+
+#. Template Name of the plugin/theme
+#: page/page-full.php:4
+msgid "PleinePage"
+msgstr "PleinePage"
+
+#: 404.php:10 archive-doliproduct.php:10 archive.php:10 category.php:10
+#: functions/setup.php:149 functions/widgets.php:9 index.php:10 page.php:10
+#: search.php:10 single-doliproduct.php:10 single.php:10
+#: taxonomy-doliproduct_category.php:10
+msgid "Left sidebar"
+msgstr "Linkse zijbalk"
+
 #: 404.php:23
 msgid "Error"
 msgstr "Fout"
@@ -28,44 +65,91 @@ msgstr "Fout"
 msgid "The page you were looking for does not exist."
 msgstr "De pagina die u zocht bestaat niet."
 
+#: 404.php:30 archive-doliproduct.php:30 archive.php:30 category.php:30
+#: functions/setup.php:148 functions/widgets.php:22 index.php:30 page.php:26
+#: search.php:30 single-doliproduct.php:26 single.php:26
+#: taxonomy-doliproduct_category.php:30
+msgid "Right sidebar"
+msgstr "Rechtse zijbalk"
+
+#: archive-doliproduct.php:22
+msgid "Shop"
+msgstr "Shop"
+
+#: archive.php:22
+msgid "Archives"
+msgstr "Archieven"
+
 #: author.php:24
 #, php-format
 msgid "Author %s"
 msgstr "Auteur %s"
 
 #: category.php:22
-msgid "Category :"
-msgstr "Categorie :"
+msgid "News:"
+msgstr "Nieuws:"
 
-#: footer.php:7
+#: footer.php:12
 msgid "Payment modes"
 msgstr "Betalingsmodi"
 
+#: footer.php:12
+msgid "Accepted payment methods"
+msgstr "Geaccepteerde betaalmethoden"
+
+#: footer.php:21
+msgid "Visa, Mastercard and American Express"
+msgstr "Visa, Mastercard en American Express"
+
+#: footer.php:22
+msgid "Apple Pay"
+msgstr "Apple pay"
+
+#: footer.php:23
+msgid "SEPA direct debit"
+msgstr "SEPA-incasso"
+
+#: footer.php:24
+msgid "iDEAL"
+msgstr "iDEAL"
+
 #: footer.php:25
+msgid "Bank transfer"
+msgstr "Bankoverschrijving"
+
+#: footer.php:26
+msgid "Cheque"
+msgstr "Cheque"
+
+#: footer.php:28
+msgid "Cash"
+msgstr "Cash geld"
+
+#: footer.php:35
 msgid "Social networks"
 msgstr "Sociale netwerken"
 
-#: footer.php:37
+#: footer.php:67
 msgid "Resources"
 msgstr "Hulpbronen"
 
-#: footer.php:40
+#: footer.php:70
 msgid "Terms of service"
 msgstr "Servicevoorwaarden"
 
-#: footer.php:42
+#: footer.php:74
 msgid "Kiosk mode ON"
 msgstr "Kioskmodus AAN"
 
-#: footer.php:59
+#: footer.php:80
 msgid "All rights reserved"
 msgstr "Alle rechten voorbehouden"
 
-#: footer.php:59
+#: footer.php:80
 msgid "Legal notice"
 msgstr "Wettelijke kennisgeving"
 
-#: footer.php:70
+#: footer.php:96
 #, php-format
 msgid ""
 "Designed with <i class=\"fas fa-heart text-danger\"></i> by <b>%s</b> and "
@@ -74,399 +158,337 @@ msgstr ""
 "Ontworpen met <i class=\"fas fa-heart text-danger\"></i> door <b>%s</b> en "
 "gehost met <i class=\"fas fa-leaf text-success\"></i> door <b>%s</b>"
 
-#: footer.php:72
+#: footer.php:105
 #, php-format
 msgid "Designed with <i class=\"fas fa-heart text-danger\"></i> by <b>%s</b>"
 msgstr ""
 "Ontworpen met <i class=\"fas fa-heart text-danger\"></i> door <b>%s</b>"
 
-#: footer.php:79 footer.php:93
+#: footer.php:115
+msgid "Quick navigation"
+msgstr "Snelle navigatie"
+
+#: footer.php:117
+msgid "Bottom menu"
+msgstr "Menu onderaan"
+
+#: footer.php:118
+msgid "Toggle navigation"
+msgstr "Navigatie Aan/uit schakelen"
+
+#: footer.php:119 header.php:66
 msgid "Menu"
 msgstr "Menu"
 
-#: footer.php:81
+#: footer.php:121
 msgid "Home"
 msgstr "Home"
 
-#: footer.php:84 header.php:80 header.php:83 header.php:85
-msgid "My account"
-msgstr "Mijn Account"
+#: footer.php:125 header.php:90
+#, php-format
+msgid "Cart, %s item"
+msgid_plural "Cart, %s items"
+msgstr[0] "Winkelwagen, %s artikel"
+msgstr[1] "Winkelwagen, %s artikelen"
 
-#: footer.php:84 footer.php:86 header.php:73 header.php:75
+#: footer.php:130 footer.php:132
 msgid "Cart"
 msgstr "Winkelmandje"
 
-#: footer.php:89
-msgid "Account"
-msgstr "﻿Account"
+#: functions.php:185
+msgid "Social sharing"
+msgstr "Delen op sociale media"
 
-#: functions.php:160
-msgid "year"
-msgstr "jaar"
+#: functions.php:187
+msgid "Share by email"
+msgstr "Delen via e-mail"
 
-#: functions.php:160
-msgid "years"
-msgstr "jaren"
+#: functions.php:188
+msgid "Share on Facebook"
+msgstr "Delen op Facebook"
 
-#: functions.php:161
-msgid "month"
-msgstr "maand"
+#: functions.php:189
+msgid "Share on X"
+msgstr "Delen op X"
 
-#: functions.php:161
-msgid "months"
-msgstr "maanden"
+#: functions.php:190
+msgid "Share on LinkedIn"
+msgstr "Delen op LinkedIn"
 
-#: functions.php:162
-msgid "week"
-msgstr "week"
+#: functions.php:191
+msgid "Share on Pinterest"
+msgstr "Deel op Pinterest"
 
-#: functions.php:162
-msgid "weeks"
-msgstr "weken"
+#: functions.php:204 functions.php:223
+msgid "My account"
+msgstr "Mijn Account"
 
-#: functions.php:163
-msgid "day"
-msgstr "dag"
+#: functions.php:208
+msgid "My account menu"
+msgstr "Menu 'Mijn account'"
 
-#: functions.php:163
-msgid "days"
-msgstr "dagen"
+#: functions.php:222
+msgid "Welcome"
+msgstr "Welkom"
 
-#: functions.php:164
-msgid "hour"
-msgstr "uur"
+#: functions.php:227
+msgid "Dolibarr"
+msgstr "Dolibarr"
 
-#: functions.php:164
-msgid "hours"
-msgstr "uren"
+#: functions.php:231
+msgid "Administration"
+msgstr "Administratie"
 
-#: functions.php:165
-msgid "minute"
-msgstr "minuut"
+#: functions.php:234 loops/comments.php:67
+msgid "Logout"
+msgstr "Uitloggen"
 
-#: functions.php:165
-msgid "minutes"
-msgstr "minuten"
-
-#: functions.php:166
-msgid "second"
-msgstr "seconden"
-
-#: functions.php:166 functions.php:206
-msgid "seconds"
-msgstr "seconden"
-
-#: functions.php:183
+#: functions.php:278
 msgid "sometime"
 msgstr "ergens"
 
-#: functions.php:209
+#: functions.php:282
 #, php-format
 msgid "%s ago"
 msgstr "%s geleden"
 
-#: functions/feedback.php:26
-msgid "at"
-msgstr "in"
+#: functions/feedback.php:19
+#, php-format
+msgid "%1$s at %2$s"
+msgstr "%1$s om %2$s"
 
-#: functions/feedback.php:28
+#: functions/feedback.php:21
 msgid "Your comment is awaiting moderation."
 msgstr "Uw reactie moet nog beoordeeld worden."
 
-#: functions/feedback.php:39
+#: functions/feedback.php:32
 msgid "Edit"
 msgstr "Bewerk"
 
-#: functions/index-pagination.php:29
-msgid "<i class=\"fas fa-angle-left\"></i> Newer"
-msgstr "<i class=\"fas fa-angle-left\"></i>Nieuwere"
+#: functions/index-pagination.php:16
+msgid "Newer posts"
+msgstr "Nieuwere berichten"
 
-#: functions/index-pagination.php:31
-msgid "Older <i class=\"fas fa-angle-right\"></i>"
-msgstr "Oudere<i class=\"fas fa-angle-right\"></i>"
+#: functions/index-pagination.php:17
+msgid "Older posts"
+msgstr "Oudere berichten"
 
-#: functions/navbar.php:59
+#: functions/index-pagination.php:23
+msgid "Posts navigation"
+msgstr "Berichten navigatie"
+
+#: functions/navbar.php:81
 msgid "Navbar"
 msgstr "Navbar"
 
-#: functions/search-widget.php:4
+#: functions/search-widget.php:6 navbar-search.php:10
+msgid "Site search"
+msgstr "Zoeken op de website"
+
+#: functions/search-widget.php:8 navbar-search.php:12
+msgid "Search for:"
+msgstr "Zoeken naar:"
+
+#: functions/search-widget.php:9
 msgid "Your search"
 msgstr "Uw zoekopdracht"
 
-#: functions/setup.php:23
+#: functions/search-widget.php:10 navbar-search.php:14
+msgid "Search"
+msgstr "Zoeken"
+
+#: functions/setup.php:31
 msgid "Read more"
 msgstr "Lees meer"
 
-#: functions/setup.php:40
+#: functions/setup.php:62
 msgid "Theme Layout Settings"
 msgstr "Instellingen voor thema-indeling"
 
-#: functions/setup.php:42
+#: functions/setup.php:64
 msgid "Container width and sidebar defaults"
 msgstr "Standaardinstellingen voor containerbreedte en zijbalk"
 
-#: functions/setup.php:57
+#: functions/setup.php:70
 msgid "Container Width"
 msgstr "Containerbreedte"
 
-#: functions/setup.php:58
+#: functions/setup.php:71
 msgid "Choose between Bootstrap's container and container-fluid"
 msgstr "Kies tussen bootstrap's container en containervloeistof"
 
-#: functions/setup.php:63
+#: functions/setup.php:75
 msgid "Fixed width container"
 msgstr "Container met vaste breedte"
 
-#: functions/setup.php:64
+#: functions/setup.php:76
 msgid "Full width container"
 msgstr "Volledige breedte van container"
 
-#: functions/setup.php:81
+#: functions/setup.php:80
 msgid "Css scheme"
 msgstr "Css-schema"
 
-#: functions/setup.php:82 functions/setup.php:131 functions/setup.php:280
-msgid "Choose between scheme"
-msgstr "Kies tussen schema"
+#: functions/setup.php:81
+msgid "Bootstrap 6 default scheme"
+msgstr "Standaardkleurenschema van Bootstrap 6"
 
-#: functions/setup.php:87
-msgid "Default"
-msgstr "Standaard"
-
-#: functions/setup.php:88
-msgid "Brite"
-msgstr "Brite"
-
-#: functions/setup.php:89
-msgid "Cerulean"
-msgstr "Cerulean"
-
-#: functions/setup.php:90
-msgid "Cosmo"
-msgstr "Cosmo"
-
-#: functions/setup.php:91
-msgid "Cyborg"
-msgstr "Cyborg"
-
-#: functions/setup.php:92
-msgid "Darkly"
-msgstr "Darkly"
-
-#: functions/setup.php:93
-msgid "Flatly"
-msgstr "Plat"
-
-#: functions/setup.php:94
-msgid "Journal"
-msgstr "Register"
-
-#: functions/setup.php:95
-msgid "Litera"
-msgstr "Litera"
-
-#: functions/setup.php:96
-msgid "Lumen"
-msgstr "Lumen (Lumen)"
-
-#: functions/setup.php:97
-msgid "Lux"
-msgstr "Lux"
-
-#: functions/setup.php:98
-msgid "Materia"
-msgstr "Materia"
-
-#: functions/setup.php:99
-msgid "Minty"
-msgstr "Minty"
-
-#: functions/setup.php:100
-msgid "Morph"
-msgstr "Morph"
-
-#: functions/setup.php:101
-msgid "Pulse"
-msgstr "Polsslag"
-
-#: functions/setup.php:102
-msgid "Quartz"
-msgstr "Quartz"
-
-#: functions/setup.php:103
-msgid "Sandstone"
-msgstr "Zandsteen"
-
-#: functions/setup.php:104
-msgid "Simplex"
-msgstr "Simplex"
-
-#: functions/setup.php:105
-msgid "Sketchy"
-msgstr "Schetsmatig"
-
-#: functions/setup.php:106
-msgid "Slate"
-msgstr "Leisteen"
-
-#: functions/setup.php:107
-msgid "Solar"
-msgstr "Zonne-energie"
-
-#: functions/setup.php:108
-msgid "Spacelab"
-msgstr "Spacelab"
-
-#: functions/setup.php:109
-msgid "Superhero"
-msgstr "Superheld"
-
-#: functions/setup.php:110
-msgid "United"
-msgstr "Verenigde"
-
-#: functions/setup.php:111
-msgid "Vapor"
-msgstr "Vapor"
-
-#: functions/setup.php:112
-msgid "Yeti"
-msgstr "Yeti"
-
-#: functions/setup.php:113
-msgid "Zephyr"
-msgstr "Zephyr"
-
-#: functions/setup.php:130
+#: functions/setup.php:115
 msgid "Navbar Color scheme"
 msgstr "Navbar-kleurschema"
 
-#: functions/setup.php:137 functions/setup.php:287
+#: functions/setup.php:116 functions/setup.php:233
+msgid "Choose between scheme"
+msgstr "Kies tussen schema"
+
+#: functions/setup.php:120 functions/setup.php:239
 msgid "Light scheme"
 msgstr "Lichtregeling"
 
-#: functions/setup.php:138 functions/setup.php:288
+#: functions/setup.php:121 functions/setup.php:240
 msgid "Dark scheme"
 msgstr "Donker schema"
 
-#: functions/setup.php:139 functions/setup.php:289
+#: functions/setup.php:122 functions/setup.php:241
 msgid "Primary scheme"
 msgstr "Primaire regeling"
 
-#: functions/setup.php:140 functions/setup.php:290
+#: functions/setup.php:123 functions/setup.php:242
 msgid "Secondary scheme"
 msgstr "Secundaire regeling"
 
-#: functions/setup.php:141 functions/setup.php:291
+#: functions/setup.php:124 functions/setup.php:243
 msgid "Info scheme"
 msgstr "Infoschema"
 
-#: functions/setup.php:142 functions/setup.php:292
+#: functions/setup.php:125 functions/setup.php:244
 msgid "Success scheme"
 msgstr "Succesregeling"
 
-#: functions/setup.php:143 functions/setup.php:293
+#: functions/setup.php:126 functions/setup.php:245
 msgid "Warning scheme"
 msgstr "Waarschuwingsschema"
 
-#: functions/setup.php:144 functions/setup.php:294
+#: functions/setup.php:127 functions/setup.php:246
 msgid "Danger scheme"
 msgstr "Gevarenregeling"
 
-#: functions/setup.php:161
+#: functions/setup.php:131
 msgid "Home brand style"
 msgstr "Huismerkstijl"
 
-#: functions/setup.php:162
+#: functions/setup.php:132
 msgid "Choose between style of home button"
 msgstr "Kiezen tussen stijl van de startknop"
 
-#: functions/setup.php:167
+#: functions/setup.php:136
 msgid "Brand only"
 msgstr "Alleen merk"
 
-#: functions/setup.php:168
+#: functions/setup.php:137
 msgid "Logo only"
 msgstr "Alleen logo"
 
-#: functions/setup.php:169
+#: functions/setup.php:138
 msgid "Brand & logo"
 msgstr "Merk & logo"
 
-#: functions/setup.php:170
+#: functions/setup.php:139
 msgid "Generic Home"
 msgstr "Algemeen huis"
 
-#: functions/setup.php:187
+#: functions/setup.php:143
 msgid "Sidebar Positioning"
 msgstr "Positie van zijbalk"
 
-#: functions/setup.php:188
+#: functions/setup.php:144
 msgid ""
 "Set sidebar's default position. Can either be: right, left, both or none."
 msgstr ""
 "De standaardpositie van de zijbalk instellen. Kan zijn: rechts, links, beide "
 "of geen."
 
-#: functions/setup.php:193 functions/widgets.php:22
-msgid "Right sidebar"
-msgstr "Rechtse zijbalk"
-
-#: functions/setup.php:194 functions/widgets.php:9
-msgid "Left sidebar"
-msgstr "Linkse zijbalk"
-
-#: functions/setup.php:195
+#: functions/setup.php:150
 msgid "Left & Right sidebars"
 msgstr "Linker- en rechterzijbalk"
 
-#: functions/setup.php:196
+#: functions/setup.php:151
 msgid "No sidebar"
 msgstr "Geen sidebar"
 
-#: functions/setup.php:213
+#: functions/setup.php:155
 msgid "Carousel / Favorite image"
 msgstr "Carrousel / Favoriete afbeelding"
 
-#: functions/setup.php:214
+#: functions/setup.php:156
 msgid "Set carousel / image"
 msgstr "Carrousel / afbeelding instellen"
 
-#: functions/setup.php:219
+#: functions/setup.php:160
 msgid "Carousel and images on every pages"
 msgstr "Carrousel en afbeeldingen op elke pagina"
 
-#: functions/setup.php:220
+#: functions/setup.php:161
 msgid "Only image on pages"
 msgstr "Alleen afbeelding op pagina's"
 
-#: functions/setup.php:221
+#: functions/setup.php:162
 msgid "Only carousel and images on posts"
 msgstr "Alleen carrousel en afbeeldingen op berichten"
 
-#: functions/setup.php:222
+#: functions/setup.php:163
 msgid "No carousel or images"
 msgstr "Geen carrousel of afbeeldingen"
 
-#: functions/setup.php:235
+#: functions/setup.php:194
 msgid "Restore the native admin bar"
 msgstr "De oorspronkelijke beheerdersbalk herstellen"
 
-#: functions/setup.php:248
+#: functions/setup.php:195
 msgid "Remove the shadow of content box"
 msgstr "Het vak schaduw van inhoud verwijderen"
 
-#: functions/setup.php:261
+#: functions/setup.php:196
 msgid "Remove the card of content box"
 msgstr "Het vak schaduw van inhoud verwijderen"
 
-#: functions/setup.php:279
+#: functions/setup.php:232
 msgid "Networkbar Color scheme"
 msgstr "Kleurschema netwerkbalk"
 
-#: functions/setup.php:286
+#: functions/setup.php:238
 msgid "Not active"
 msgstr "Niet actief"
+
+#: functions/split-post-pagination.php:77
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr "Pagina %1$s van %2$s"
+
+#: functions/split-post-pagination.php:81
+msgid "Page navigation"
+msgstr "Paginanavigatie"
+
+#: functions/split-post-pagination.php:88
+msgid "First page"
+msgstr "Eerste pagina"
+
+#: functions/split-post-pagination.php:95
+msgid "Previous page"
+msgstr "Vorige Pagina"
+
+#: functions/split-post-pagination.php:109
+#, php-format
+msgid "Page %s"
+msgstr "Pagina %s"
+
+#: functions/split-post-pagination.php:118
+msgid "Next page"
+msgstr "Volgende pagina"
+
+#: functions/split-post-pagination.php:125
+msgid "Last page"
+msgstr "Laatste pagina"
 
 #: functions/widgets.php:11
 msgid "The left sidebar widget area"
@@ -508,376 +530,354 @@ msgstr "Caroussel (Caroussel)"
 msgid "The caroussel widget area"
 msgstr "Het caroussel widget gebied"
 
-#: header.php:88
-msgid "Dolibarr"
-msgstr "Dolibarr"
+#: header.php:37
+msgid "Primary navigation"
+msgstr "Primaire navigatie"
 
-#: header.php:92
-msgid "Administration"
-msgstr "Administratie"
+#: header.php:64
+msgid "Navigation"
+msgstr "Navigatie"
 
-#: header.php:95 loops/comments.php:49
-msgid "Logout"
-msgstr "Uitloggen"
+#: header.php:67
+msgid "Close"
+msgstr "Sluit"
 
-#: lib/plugin-update-checker/Puc/v5p0/Plugin/Ui.php:56
-#: lib/plugin-update-checker/Puc/v5p1/Plugin/Ui.php:56
-#: lib/plugin-update-checker/Puc/v5p2/Plugin/Ui.php:56
-#: lib/plugin-update-checker/Puc/v5p3/Plugin/Ui.php:56
-#: lib/plugin-update-checker/Puc/v5p4/Plugin/Ui.php:56
-#: lib/plugin-update-checker/Puc/v5p6/Plugin/Ui.php:56
+#: header.php:84
+msgid "Choose language"
+msgstr "Taal kiezen"
+
+#: index.php:22
+msgid "News"
+msgstr "Nieuws"
+
+#: lib/plugin-update-checker/Puc/v5p7/Plugin/Ui.php:56
 msgid "View details"
 msgstr "Details bekijken"
 
-#: lib/plugin-update-checker/Puc/v5p0/Plugin/Ui.php:79
-#: lib/plugin-update-checker/Puc/v5p1/Plugin/Ui.php:79
-#: lib/plugin-update-checker/Puc/v5p2/Plugin/Ui.php:79
-#: lib/plugin-update-checker/Puc/v5p3/Plugin/Ui.php:79
-#: lib/plugin-update-checker/Puc/v5p4/Plugin/Ui.php:79
-#: lib/plugin-update-checker/Puc/v5p6/Plugin/Ui.php:79
+#: lib/plugin-update-checker/Puc/v5p7/Plugin/Ui.php:79
 #, php-format
 msgid "More information about %s"
 msgstr "Meer informatie over %s"
 
-#: lib/plugin-update-checker/Puc/v5p0/Plugin/Ui.php:130
-#: lib/plugin-update-checker/Puc/v5p1/Plugin/Ui.php:130
-#: lib/plugin-update-checker/Puc/v5p2/Plugin/Ui.php:130
-#: lib/plugin-update-checker/Puc/v5p3/Plugin/Ui.php:130
-#: lib/plugin-update-checker/Puc/v5p4/Plugin/Ui.php:130
-#: lib/plugin-update-checker/Puc/v5p6/Plugin/Ui.php:130
+#: lib/plugin-update-checker/Puc/v5p7/Plugin/Ui.php:130
 msgid "Check for updates"
 msgstr "Controleren op updates"
 
-#: lib/plugin-update-checker/Puc/v5p0/Plugin/Ui.php:217
-#: lib/plugin-update-checker/Puc/v5p1/Plugin/Ui.php:217
-#: lib/plugin-update-checker/Puc/v5p2/Plugin/Ui.php:217
-#: lib/plugin-update-checker/Puc/v5p3/Plugin/Ui.php:217
-#: lib/plugin-update-checker/Puc/v5p4/Plugin/Ui.php:217
-#: lib/plugin-update-checker/Puc/v5p6/Plugin/Ui.php:217
+#: lib/plugin-update-checker/Puc/v5p7/Plugin/Ui.php:217
 #, php-format
 msgctxt "the plugin title"
 msgid "The %s plugin is up to date."
 msgstr "De invoegtoepassing %s is up-to-date."
 
-#: lib/plugin-update-checker/Puc/v5p0/Plugin/Ui.php:219
-#: lib/plugin-update-checker/Puc/v5p1/Plugin/Ui.php:219
-#: lib/plugin-update-checker/Puc/v5p2/Plugin/Ui.php:219
-#: lib/plugin-update-checker/Puc/v5p3/Plugin/Ui.php:219
-#: lib/plugin-update-checker/Puc/v5p4/Plugin/Ui.php:219
-#: lib/plugin-update-checker/Puc/v5p6/Plugin/Ui.php:219
+#: lib/plugin-update-checker/Puc/v5p7/Plugin/Ui.php:219
 #, php-format
 msgctxt "the plugin title"
 msgid "A new version of the %s plugin is available."
 msgstr "Er is een nieuwe versie van de invoegtoepassing %s beschikbaar."
 
-#: lib/plugin-update-checker/Puc/v5p0/Plugin/Ui.php:221
-#: lib/plugin-update-checker/Puc/v5p1/Plugin/Ui.php:221
-#: lib/plugin-update-checker/Puc/v5p2/Plugin/Ui.php:221
-#: lib/plugin-update-checker/Puc/v5p3/Plugin/Ui.php:221
-#: lib/plugin-update-checker/Puc/v5p4/Plugin/Ui.php:221
-#: lib/plugin-update-checker/Puc/v5p6/Plugin/Ui.php:221
+#: lib/plugin-update-checker/Puc/v5p7/Plugin/Ui.php:221
 #, php-format
 msgctxt "the plugin title"
 msgid "Could not determine if updates are available for %s."
 msgstr "Kan niet bepalen of er updates beschikbaar zijn voor %s."
 
-#: lib/plugin-update-checker/Puc/v5p0/Plugin/Ui.php:227
-#: lib/plugin-update-checker/Puc/v5p1/Plugin/Ui.php:227
-#: lib/plugin-update-checker/Puc/v5p2/Plugin/Ui.php:227
-#: lib/plugin-update-checker/Puc/v5p3/Plugin/Ui.php:227
-#: lib/plugin-update-checker/Puc/v5p4/Plugin/Ui.php:227
-#: lib/plugin-update-checker/Puc/v5p6/Plugin/Ui.php:227
+#: lib/plugin-update-checker/Puc/v5p7/Plugin/Ui.php:227
 #, php-format
 msgid "Unknown update checker status \"%s\""
 msgstr "Onbekende status van Update Checker %s"
 
-#: lib/plugin-update-checker/Puc/v5p0/Vcs/PluginUpdateChecker.php:98
-#: lib/plugin-update-checker/Puc/v5p1/Vcs/PluginUpdateChecker.php:98
-#: lib/plugin-update-checker/Puc/v5p2/Vcs/PluginUpdateChecker.php:98
-#: lib/plugin-update-checker/Puc/v5p3/Vcs/PluginUpdateChecker.php:113
-#: lib/plugin-update-checker/Puc/v5p4/Vcs/PluginUpdateChecker.php:113
-#: lib/plugin-update-checker/Puc/v5p6/Vcs/PluginUpdateChecker.php:113
+#: lib/plugin-update-checker/Puc/v5p7/Vcs/PluginUpdateChecker.php:113
 msgid "There is no changelog available."
 msgstr "Er is geen changelog beschikbaar."
 
-#: loops/comments.php:8
+#: lib/updatepulse-updater/class-updatepulse-updater.php:382
+#: lib/updatepulse-updater/class-updatepulse-updater.php:996
+msgid "Deactivate"
+msgstr "Deactiveer"
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:389
+#: lib/updatepulse-updater/class-updatepulse-updater.php:993
+msgid "Deactivation is possible after:"
+msgstr "Deactivering is mogelijk na:"
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:398
+msgid "An undefined error occurred while activating the license."
+msgstr "Er is een onbekende fout opgetreden bij het activeren van de licentie."
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:614
+msgid "Sorry, you are not allowed to access this page."
+msgstr "Je hebt geen toegang tot deze pagina."
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:618
+msgid "Theme License - "
+msgstr "Themalicentie - "
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:881
+msgid ""
+"Unexpected Error! The query to retrieve the license data returned a "
+"malformed response."
+msgstr ""
+"Onverwachte fout! De query om de licentiegegevens op te halen, heeft een "
+"verkeerd gegeven antwoord geretourneerd."
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:902
+msgid "The license is already activated for this domain."
+msgstr "De licentie is al geactiveerd voor dit domein."
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:910
+msgid ""
+"The license has reached the maximum number of activations and cannot be "
+"activated for this domain."
+msgstr ""
+"De licentie heeft het maximum aantal activeringen bereikt en kan niet worden "
+"geactiveerd voor dit domein."
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:915
+msgid "The license is already deactivated for this domain."
+msgstr "De licentie is voor dit domein al gedeactiveerd."
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:925
+msgid "The license may not be deactivated yet."
+msgstr "De licentie is mogelijk nog niet gedeactiveerd."
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:933
+msgid ""
+"The license is blocked and cannot be updated anymore. Please use another "
+"license key."
+msgstr ""
+"De licentie is geblokkeerd en kan niet meer worden bijgewerkt. Gebruik een "
+"andere licentiesleutel."
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:936
+msgid ""
+"The license has not been activated and its status is still pending. Please "
+"try again or use another license key."
+msgstr ""
+"De licentie is nog niet geactiveerd en de status is nog ‘in behandeling’. "
+"Probeer het nog eens of gebruik een andere licentiesleutel."
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:939
+msgid "The provided license key is invalid. Please use another license key."
+msgstr ""
+"De opgegeven licentiesleutel is ongeldig. Gebruik een andere licentiesleutel."
+
+#. translators: the license expiry date
+#: lib/updatepulse-updater/class-updatepulse-updater.php:949
+#, php-format
+msgid "The license expired on %s and needs to be renewed to be updated."
+msgstr ""
+"De licentie is verlopen op %s en moet worden verlengd om te worden "
+"bijgewerkt."
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:953
+msgid "The license expired and needs to be renewed to be updated."
+msgstr ""
+"De licentie is verlopen en moet worden verlengd om te worden bijgewerkt."
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:960
+msgid ""
+"The provided license key does not appear to be valid. Please use another "
+"license key."
+msgstr ""
+"De opgegeven licentiesleutel lijkt niet geldig te zijn. Gebruik een andere "
+"licentiesleutel."
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:965
+msgid ""
+"An active license is required to update the plugin. Please provide a valid "
+"license key in Plugins > Installed Plugins."
+msgstr ""
+"Een actieve licentie is vereist om de plug-in bij te werken. Geef een "
+"geldige licentiesleutel op in Plug-ins > Geïnstalleerde plug-ins."
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:967
+msgid ""
+"An active license is required to update the theme. Please provide a valid "
+"license key in Appearence > Theme License."
+msgstr ""
+"Een actieve licentie is vereist om het thema bij te werken. Geef een geldige "
+"licentiesleutel op in Appearence > Themalicentie."
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:972
+msgid "An unexpected error has occured."
+msgstr "Er is een onverwachte fout opgetreden."
+
+#: lib/updatepulse-updater/class-updatepulse-updater.php:978
+msgid ""
+"An unexpected error has occured. Please try again. If the problem persists, "
+"please contact support."
+msgstr ""
+"Er is een onverwachte fout opgetreden. Probeer het nog eens. Neem contact op "
+"met de helpdesk als het probleem zich blijft voordoen."
+
+#: lib/updatepulse-updater/templates/license-form.php:6
+msgid "Current license key:"
+msgstr "Huidige licentiesleutel:"
+
+#: lib/updatepulse-updater/templates/license-form.php:9
+msgid "License key:"
+msgstr "Licentiesleutel:"
+
+#: lib/updatepulse-updater/templates/license-form.php:11
+msgid "Activate"
+msgstr "Activeer"
+
+#: loops/comments.php:9
 msgid "This post is password protected. Enter the password to view comments."
 msgstr ""
 "Dit bericht is beveiligd met een wachtwoord. Voer het wachtwoord in om "
 "reacties te bekijken."
 
-#: loops/comments.php:28
+#: loops/comments.php:20
+#, php-format
+msgid "%s response"
+msgid_plural "%s responses"
+msgstr[0] "%s reactie"
+msgstr[1] "%s reacties"
+
+#: loops/comments.php:29
+msgid "Comment pages"
+msgstr "Reactiepagina's"
+
+#: loops/comments.php:37
 msgid "Be the first to write a comment."
 msgstr "Schrijf als eerste een reactie."
 
-#: loops/comments.php:37
+#: loops/comments.php:45
 msgid "Comment"
 msgstr "Reactie"
 
-#: loops/comments.php:37
+#: loops/comments.php:45
 #, php-format
 msgid "Responses to %s"
 msgstr "Reacties op %s"
 
-#: loops/comments.php:41
-msgid ""
-"You must be <a href=\"#\" data-bs-toggle=\"modal\" data-bs-"
-"target=\"#DoliconnectLogin\">logged in</a> to post a comment."
-msgstr ""
-"Je moet <a href=\"#\" data-bs-toggle=\"modal\" data-bs-"
-"target=\"#DoliconnectLogin\">ingelogd</a> zijn om een reactie te plaatsen."
-
-#: loops/comments.php:42
+#: loops/comments.php:51
 #, php-format
 msgid "You must be <a href=\"%s\">logged in</a> to post a comment."
 msgstr "U moet <a href='%s'>ingelogd</a> zijn om een reactie te geven."
 
-#: loops/comments.php:47 loops/comments.php:48
+#: loops/comments.php:61
 msgid "Logged in as"
 msgstr "Aangemeld als"
 
-#: loops/comments.php:49
-msgid "Log out of this account"
-msgstr "Uitloggen van dit account"
-
-#: loops/comments.php:53 loops/comments.php:54
+#: loops/comments.php:71 loops/comments.php:72
 msgid "Your name"
 msgstr "Je naam"
 
-#: loops/comments.php:54
+#: loops/comments.php:71
 msgid "(required)"
 msgstr "(verplicht)"
 
-#: loops/comments.php:57 loops/comments.php:58
+#: loops/comments.php:75 loops/comments.php:76
 msgid "Your email address"
 msgstr "Uw e-mailadres"
 
-#: loops/comments.php:58
+#: loops/comments.php:75
 msgid "(required, but will not be published)"
 msgstr "(vereist, maar zal niet worden gepubliceerd)"
 
-#: loops/comments.php:61
-msgid "Your website url"
-msgstr "Url van uw website"
-
-#: loops/comments.php:62
+#: loops/comments.php:79
 msgid "Your website"
 msgstr "Uw website"
 
-#: loops/comments.php:62
+#: loops/comments.php:79
 msgid "if you have one (not required)"
 msgstr "als u er een hebt (niet vereist)"
 
-#: loops/comments.php:66
-msgid "Your comment"
-msgstr "Uw opmerking"
+#: loops/comments.php:80
+msgid "Your website url"
+msgstr "Url van uw website"
 
-#: loops/comments.php:67
+#: loops/comments.php:84
 msgid "Message"
 msgstr "Bericht"
 
-#: loops/comments.php:69
+#: loops/comments.php:85
+msgid "Your comment"
+msgstr "Uw opmerking"
+
+#: loops/comments.php:87
 msgid "Submit comment"
 msgstr "Verstuur reactie"
+
+#: loops/content-doliproduct.php:15
+msgid "Edit this item"
+msgstr "Dit item wijzigen"
+
+#: loops/content-doliproduct.php:17 loops/content-single.php:18
+msgid "By"
+msgstr "Door"
+
+#: loops/content-doliproduct.php:23 loops/content-single.php:24
+#, php-format
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s reactie"
+msgstr[1] "%s reacties"
+
+#: loops/content-doliproduct.php:38 loops/content-single.php:39
+msgid "About the author"
+msgstr "Over de auteur"
+
+#: loops/content-doliproductlist.php:16
+#, php-format
+msgid "View %s"
+msgstr "Bekijk %s"
+
+#: loops/content-doliproductlist.php:30 loops/content.php:29
+msgid "Previous"
+msgstr "Vorige"
+
+#: loops/content-doliproductlist.php:32 loops/content.php:31
+msgid "Next"
+msgstr "Volgende"
+
+#: loops/content-full.php:12 loops/content-page.php:11
+msgid "Edit this page"
+msgstr "Deze pagina bewerken"
 
 #: loops/content-search.php:19
 msgid "Sorry, your search yielded no results."
 msgstr "Je zoekopdracht heeft helaas geen resultaten opgeleverd."
 
-#: loops/content-single.php:13
-msgid "By"
-msgstr "Door"
+#: loops/content-single.php:16
+msgid "Edit this post"
+msgstr "Dit bericht bewerken"
 
-#: loops/content.php:19
+#: loops/content.php:16
+#, php-format
+msgid "Read %s"
+msgstr "Lees %s"
+
+#: loops/content.php:20
 msgid "Post"
 msgstr "Post"
 
-#: loops/content.php:19
+#: loops/content.php:20
 msgid "No comments yet"
 msgstr "Nog geen reacties"
 
-#: loops/content.php:19
+#: loops/content.php:20
 msgid "1 comment"
 msgstr "1 reactie"
 
-#: loops/content.php:19
+#: loops/content.php:20
+msgid "% comments"
+msgstr "% reacties"
+
+#: loops/content.php:20
 msgid "Comments are off"
 msgstr "Opmerkingen zijn uitgeschakeld"
 
-#: loops/content.php:28
-msgid "Previous"
-msgstr "Vorige"
-
-#: loops/content.php:30
-msgid "Next"
-msgstr "Volgende"
-
-#: navbar-search.php:12
-msgctxt "ptibogxivtheme"
-msgid "Search"
-msgstr "Zoeken"
+#: navbar-search.php:13
+msgid "Search..."
+msgstr "Zoeken..."
 
 #: search.php:22
 msgid "Search Results for"
 msgstr "Zoekresultaten voor"
 
-#. Theme Name of the plugin/theme
-msgid "ptibogxivtheme"
-msgstr "ptibogxivtheme"
-
-#. Theme URI of the plugin/theme
-#. Author URI of the plugin/theme
-msgid "https://www.ptibogxiv.eu"
-msgstr "https://www.ptibogxiv.eu"
-
-#. Description of the plugin/theme
-msgid "Bootstrap Starter Theme for WordPress & Doliconnect"
-msgstr "Bootstrap Starter Thema voor WordPress & Doliconnect"
-
-#. Author of the plugin/theme
-msgid "ptibogxiv"
-msgstr "ptibogxiv"
-
-#~ msgid "Choose language"
-#~ msgstr "Taal kiezen"
-
-#~ msgid "Sign in"
-#~ msgstr "Aanmelden"
-
-#~ msgid "Basket"
-#~ msgstr "Winkelmandje"
-
-#~ msgid "Sign out"
-#~ msgstr "Afmelden"
-
-#~ msgid "Editor"
-#~ msgstr "Editor"
-
-#~ msgid "Responsible for publishing"
-#~ msgstr "Verantwoordelijk voor publicatie"
-
-#~ msgid "Design"
-#~ msgstr "Design"
-
-#~ msgid "Hosting"
-#~ msgstr "Hosting"
-
-#~ msgid "Contact us"
-#~ msgstr "Contacteer ons"
-
-#~ msgid "Post on"
-#~ msgstr "Post op"
-
-#~ msgid "Comments are closed."
-#~ msgstr "Reacties zijn uitgeschakeld."
-
-#~ msgid "https://www.ptibogxiv.net/en"
-#~ msgstr "https://www.ptibogxiv.net/en"
-
-#~ msgid "Sorry, you are not allowed to access this page."
-#~ msgstr "Je hebt geen toegang tot deze pagina."
-
-#~ msgid "Theme License - "
-#~ msgstr "Themalicentie - "
-
-#~ msgid ""
-#~ "Unexpected Error! The query to retrieve the license data returned a "
-#~ "malformed response."
-#~ msgstr ""
-#~ "Onverwachte fout! De query om de licentiegegevens op te halen, heeft een "
-#~ "verkeerd gegeven antwoord geretourneerd."
-
-#~ msgid "The license is already in use for this domain."
-#~ msgstr "De licentie is al in gebruik voor dit domein."
-
-#~ msgid ""
-#~ "The license has reached the maximum number of activations and cannot be "
-#~ "activated for this domain."
-#~ msgstr ""
-#~ "De licentie heeft het maximum aantal activeringen bereikt en kan niet "
-#~ "worden geactiveerd voor dit domein."
-
-#~ msgid "The license is already inactive for this domain."
-#~ msgstr "De licentie is al inactief voor dit domein."
-
-#, php-format
-#~ msgid "The license expired on %s and needs to be renewed to be updated."
-#~ msgstr ""
-#~ "De licentie is verlopen op %s en moet worden verlengd om te worden "
-#~ "bijgewerkt."
-
-#~ msgid "The license expired and needs to be renewed to be updated."
-#~ msgstr ""
-#~ "De licentie is verlopen en moet worden verlengd om te worden bijgewerkt."
-
-#~ msgid ""
-#~ "The license is blocked and cannot be updated anymore. Please use another "
-#~ "license key."
-#~ msgstr ""
-#~ "De licentie is geblokkeerd en kan niet meer worden bijgewerkt. Gebruik "
-#~ "een andere licentiesleutel."
-
-#~ msgid ""
-#~ "The license has not been activated and its status is stil pending. Please "
-#~ "try again or use another license key."
-#~ msgstr ""
-#~ "De licentie is niet geactiveerd en de status ervan is stil in "
-#~ "behandeling. Probeer het opnieuw of gebruik een andere licentiesleutel."
-
-#~ msgid "The provided license key is invalid. Please use another license key."
-#~ msgstr ""
-#~ "De opgegeven licentiesleutel is ongeldig. Gebruik een andere "
-#~ "licentiesleutel."
-
-#~ msgid ""
-#~ "The provided license key does not appear to be valid. Please use another "
-#~ "license key."
-#~ msgstr ""
-#~ "De opgegeven licentiesleutel lijkt niet geldig te zijn. Gebruik een "
-#~ "andere licentiesleutel."
-
-#~ msgid ""
-#~ "An active license is required to update the plugin. Please provide a "
-#~ "valid license key in Plugins > Installed Plugins."
-#~ msgstr ""
-#~ "Een actieve licentie is vereist om de plug-in bij te werken. Geef een "
-#~ "geldige licentiesleutel op in Plug-ins > Geïnstalleerde plug-ins."
-
-#~ msgid ""
-#~ "An active license is required to update the theme. Please provide a valid "
-#~ "license key in Appearence > Theme License."
-#~ msgstr ""
-#~ "Een actieve licentie is vereist om het thema bij te werken. Geef een "
-#~ "geldige licentiesleutel op in Appearence > Themalicentie."
-
-#~ msgid ""
-#~ "An unexpected error has occured. Please try again. If the problem "
-#~ "persists, please contact the author of the plugin."
-#~ msgstr ""
-#~ "Er is een onverwachte fout opgetreden. Probeer het opnieuw. Als het "
-#~ "probleem blijft bestaan, neem dan contact op met de auteur van de plugin."
-
-#~ msgid ""
-#~ "An unexpected error has occured. Please try again. If the problem "
-#~ "persists, please contact the author of the theme."
-#~ msgstr ""
-#~ "Er is een onverwachte fout opgetreden. Probeer het opnieuw. Als het "
-#~ "probleem blijft bestaan, neem dan contact op met de auteur van het thema."
-
-#~ msgid "Current license key:"
-#~ msgstr "Huidige licentiesleutel:"
-
-#~ msgid "License key to change:"
-#~ msgstr "Licentiesleutel om te wijzigen:"
-
-#~ msgid "Go to basket"
-#~ msgstr "Ga naar mandje"
-
-#~ msgid "Hosting & Theme by"
-#~ msgstr "Hosting & Thema door"
-
-#~ msgid "Theme by"
-#~ msgstr "Thema door"
-
-#~ msgid "Privacy"
-#~ msgstr "Privacy"
+#: taxonomy-doliproduct_category.php:22
+msgid "Category :"
+msgstr "Categorie :"

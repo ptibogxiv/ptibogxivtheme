@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ptibogxiv\n"
-"POT-Creation-Date: 2026-10-30 22:10+0100\n"
-"PO-Revision-Date: 2026-10-30 22:12+0100\n"
+"POT-Creation-Date: 2027-01-02 17:11+0100\n"
+"PO-Revision-Date: 2027-01-02 17:11+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: fr_FR\n"
@@ -50,6 +50,13 @@ msgstr "PleinePageAccueil"
 msgid "PleinePage"
 msgstr "PleinePage"
 
+#: 404.php:10 archive-doliproduct.php:10 archive.php:10 category.php:10
+#: functions/setup.php:149 functions/widgets.php:9 index.php:10 page.php:10
+#: search.php:10 single-doliproduct.php:10 single.php:10
+#: taxonomy-doliproduct_category.php:10
+msgid "Left sidebar"
+msgstr "Barre latérale à gauche"
+
 #: 404.php:23
 msgid "Error"
 msgstr "Erreur"
@@ -57,6 +64,13 @@ msgstr "Erreur"
 #: 404.php:24
 msgid "The page you were looking for does not exist."
 msgstr "La page que vous recherchez n’existe pas."
+
+#: 404.php:30 archive-doliproduct.php:30 archive.php:30 category.php:30
+#: functions/setup.php:148 functions/widgets.php:22 index.php:30 page.php:26
+#: search.php:30 single-doliproduct.php:26 single.php:26
+#: taxonomy-doliproduct_category.php:30
+msgid "Right sidebar"
+msgstr "Barre latérale à droite"
 
 #: archive-doliproduct.php:22
 msgid "Shop"
@@ -75,125 +89,212 @@ msgstr "Auteur %s"
 msgid "News:"
 msgstr "Actualités:"
 
-#: footer.php:7
+#: footer.php:12
 msgid "Payment modes"
 msgstr "Modes de paiement"
 
-#: footer.php:27
+#: footer.php:12
+msgid "Accepted payment methods"
+msgstr "Méthodes de paiement acceptées"
+
+#: footer.php:21
+msgid "Visa, Mastercard and American Express"
+msgstr "Visa, Mastercard et American Express"
+
+#: footer.php:22
+msgid "Apple Pay"
+msgstr "Apple Pay"
+
+#: footer.php:23
+msgid "SEPA direct debit"
+msgstr "Prélèvement SEPA"
+
+#: footer.php:24
+msgid "iDEAL"
+msgstr "iDEAL"
+
+#: footer.php:25
+msgid "Bank transfer"
+msgstr "Virement bancaire"
+
+#: footer.php:26
+msgid "Cheque"
+msgstr "Chèque"
+
+#: footer.php:28
+msgid "Cash"
+msgstr "Espèces"
+
+#: footer.php:35
 msgid "Social networks"
 msgstr "Réseaux sociaux"
 
-#: footer.php:39
+#: footer.php:67
 msgid "Resources"
 msgstr "Ressources"
 
-#: footer.php:42
+#: footer.php:70
 msgid "Terms of service"
 msgstr "Conditions Générales d’Utilisation"
 
-#: footer.php:44
+#: footer.php:74
 msgid "Kiosk mode ON"
 msgstr "Mode kiosque ON"
 
-#: footer.php:63
+#: footer.php:80
 msgid "All rights reserved"
 msgstr "Tous droits réservés"
 
-#: footer.php:63
+#: footer.php:80
 msgid "Legal notice"
 msgstr "Mentions légales"
 
-#: footer.php:66
+#: footer.php:96
 #, php-format
 msgid ""
-"Designed with <i class=\"fa-solid fa-heart fg-danger\"></i> by <b>%s</b> and "
-"hosted with <i class=\"fa-solid fa-leaf fg-success\"></i> by <b>%s</b>"
+"Designed with <i class=\"fas fa-heart text-danger\"></i> by <b>%s</b> and "
+"hosted with <i class=\"fas fa-leaf text-success\"></i> by <b>%s</b>"
 msgstr ""
-"Conçu avec <i class=\"fa-solid fa-heart fg-danger\"></i> par <b>%s</b> et "
-"hébergé sur <i class=\"fa-solid fa-leaf fg-success\"></i> par <b>%s</b>"
+"Conçu avec <i class=\"fas fa-heart text-danger\"></i> par <b>%s</b> et "
+"hébergé avec <i class=\"fas fa-leaf text-success\"></i> par <b>%s</b>"
 
-#: footer.php:68
+#: footer.php:105
 #, php-format
-msgid ""
-"Designed with <i class=\"fa-solid fa-heart fg-danger\"></i> by <b>%s</b>"
-msgstr "Conçu avec <i class=\"fa-solid fa-heart fg-danger\"></i> par <b>%s</b>"
+msgid "Designed with <i class=\"fas fa-heart text-danger\"></i> by <b>%s</b>"
+msgstr "Conçu avec <i class=\"fas fa-heart text-danger\"></i> par <b>%s</b>"
 
-#: footer.php:77
+#: footer.php:115
+msgid "Quick navigation"
+msgstr "Navigation rapide"
+
+#: footer.php:117
+msgid "Bottom menu"
+msgstr "Menu du bas de page"
+
+#: footer.php:118
 msgid "Toggle navigation"
 msgstr "Basculer la navigation"
 
-#: footer.php:78 header.php:61
+#: footer.php:119 header.php:66
 msgid "Menu"
 msgstr "Menu"
 
-#: footer.php:80
+#: footer.php:121
 msgid "Home"
 msgstr "Accueil"
 
-#: footer.php:83 functions.php:192 functions.php:195 functions.php:209
-msgid "My account"
-msgstr "Mon compte"
+#: footer.php:125 header.php:90
+#, php-format
+msgid "Cart, %s item"
+msgid_plural "Cart, %s items"
+msgstr[0] "Panier, %s article"
+msgstr[1] "Panier, %s articles"
 
-#: footer.php:83 footer.php:85 header.php:83 header.php:85
+#: footer.php:130 footer.php:132
 msgid "Cart"
 msgstr "Panier"
 
-#: functions.php:173
+#: functions.php:185
 msgid "Social sharing"
 msgstr "Partage sur les réseaux sociaux"
 
+#: functions.php:187
+msgid "Share by email"
+msgstr "Partager par email"
+
+#: functions.php:188
+msgid "Share on Facebook"
+msgstr "Partager sur Facebook"
+
+#: functions.php:189
+msgid "Share on X"
+msgstr "Partager sur X"
+
+#: functions.php:190
+msgid "Share on LinkedIn"
+msgstr "Partager sur LinkedIn"
+
+#: functions.php:191
+msgid "Share on Pinterest"
+msgstr "Partager sur Pinterest"
+
+#: functions.php:204 functions.php:223
+msgid "My account"
+msgstr "Mon compte"
+
 #: functions.php:208
+msgid "My account menu"
+msgstr "Menu « Mon compte »"
+
+#: functions.php:222
 msgid "Welcome"
 msgstr "Bienvenue"
 
-#: functions.php:212
+#: functions.php:227
 msgid "Dolibarr"
 msgstr "Dolibarr"
 
-#: functions.php:216
+#: functions.php:231
 msgid "Administration"
 msgstr "Administration"
 
-#: functions.php:219 loops/comments.php:49
+#: functions.php:234 loops/comments.php:67
 msgid "Logout"
 msgstr "Déconnexion"
 
-#: functions.php:263
+#: functions.php:278
 msgid "sometime"
 msgstr "un jour"
 
-#: functions.php:267
+#: functions.php:282
 #, php-format
 msgid "%s ago"
 msgstr "Il y a %s"
 
-#: functions/feedback.php:26
-msgid "at"
-msgstr "à"
+#: functions/feedback.php:19
+#, php-format
+msgid "%1$s at %2$s"
+msgstr "%1$s à %2$s"
 
-#: functions/feedback.php:28
+#: functions/feedback.php:21
 msgid "Your comment is awaiting moderation."
 msgstr "Votre commentaire est en attente de modération."
 
-#: functions/feedback.php:39
+#: functions/feedback.php:32
 msgid "Edit"
 msgstr "Éditer"
 
 #: functions/index-pagination.php:16
-msgid "<i class=\"fas fa-angle-left\"></i> Newer"
-msgstr "<i class=\"fas fa-angle-left\"></i> Précédent"
+msgid "Newer posts"
+msgstr "Articles plus récents"
 
 #: functions/index-pagination.php:17
-msgid "Older <i class=\"fas fa-angle-right\"></i>"
-msgstr "Suivant <i class=\"fas fa-angle-right\"></i>"
+msgid "Older posts"
+msgstr "Articles plus anciens"
 
-#: functions/navbar.php:84
+#: functions/index-pagination.php:23
+msgid "Posts navigation"
+msgstr "Navigation des articles"
+
+#: functions/navbar.php:81
 msgid "Navbar"
 msgstr "Barre de navigation"
 
-#: functions/search-widget.php:4
+#: functions/search-widget.php:6 navbar-search.php:10
+msgid "Site search"
+msgstr "Rechercher sur le site"
+
+#: functions/search-widget.php:8 navbar-search.php:12
+msgid "Search for:"
+msgstr "Recherche pour :"
+
+#: functions/search-widget.php:9
 msgid "Your search"
 msgstr "Votre recherche"
+
+#: functions/search-widget.php:10 navbar-search.php:14
+msgid "Search"
+msgstr "Chercher"
 
 #: functions/setup.php:31
 msgid "Read more"
@@ -306,14 +407,6 @@ msgstr ""
 "Définissez la position par défaut de la barre latérale. Peut être : droite, "
 "gauche, tous les deux ou aucun."
 
-#: functions/setup.php:148 functions/widgets.php:22
-msgid "Right sidebar"
-msgstr "Barre latérale à droite"
-
-#: functions/setup.php:149 functions/widgets.php:9
-msgid "Left sidebar"
-msgstr "Barre latérale à gauche"
-
 #: functions/setup.php:150
 msgid "Left & Right sidebars"
 msgstr "Barres latérales gauche et droite"
@@ -366,6 +459,36 @@ msgstr "Jeu de couleurs de la barre de réseau"
 msgid "Not active"
 msgstr "Inactif"
 
+#: functions/split-post-pagination.php:77
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr "Page %1$s sur %2$s"
+
+#: functions/split-post-pagination.php:81
+msgid "Page navigation"
+msgstr "Navigation"
+
+#: functions/split-post-pagination.php:88
+msgid "First page"
+msgstr "Première page"
+
+#: functions/split-post-pagination.php:95
+msgid "Previous page"
+msgstr "Page précédente"
+
+#: functions/split-post-pagination.php:109
+#, php-format
+msgid "Page %s"
+msgstr "Page %s"
+
+#: functions/split-post-pagination.php:118
+msgid "Next page"
+msgstr "Page suivante"
+
+#: functions/split-post-pagination.php:125
+msgid "Last page"
+msgstr "Dernière page"
+
 #: functions/widgets.php:11
 msgid "The left sidebar widget area"
 msgstr "Zone du widget latéral gauche"
@@ -406,13 +529,21 @@ msgstr "Carousel"
 msgid "The caroussel widget area"
 msgstr "La zone de widget caroussel"
 
-#: header.php:59
+#: header.php:37
+msgid "Primary navigation"
+msgstr "Navigation principale"
+
+#: header.php:64
 msgid "Navigation"
 msgstr "Navigation"
 
-#: header.php:62
+#: header.php:67
 msgid "Close"
 msgstr "Fermer"
+
+#: header.php:84
+msgid "Choose language"
+msgstr "Choisir la langue"
 
 #: index.php:22
 msgid "News"
@@ -590,90 +721,109 @@ msgstr "Clé de licence:"
 msgid "Activate"
 msgstr "Activer"
 
-#: loops/comments.php:8
+#: loops/comments.php:9
 msgid "This post is password protected. Enter the password to view comments."
 msgstr ""
 "Ce message est protégé par mot de passe. Entrer le mot de passe pour voir "
 "les commentaires."
 
-#: loops/comments.php:28
+#: loops/comments.php:20
+#, php-format
+msgid "%s response"
+msgid_plural "%s responses"
+msgstr[0] "%s Réponse"
+msgstr[1] "%s réponses"
+
+#: loops/comments.php:29
+msgid "Comment pages"
+msgstr "Pages de commentaires"
+
+#: loops/comments.php:37
 msgid "Be the first to write a comment."
 msgstr "Soyez le premier à commenter."
 
-#: loops/comments.php:37
+#: loops/comments.php:45
 msgid "Comment"
 msgstr "Commenter"
 
-#: loops/comments.php:37
+#: loops/comments.php:45
 #, php-format
 msgid "Responses to %s"
 msgstr "Réponses à %s"
 
-#: loops/comments.php:41
-msgid ""
-"You must be <a href=\"#\" data-bs-toggle=\"modal\" data-bs-"
-"target=\"#DoliconnectLogin\">logged in</a> to post a comment."
-msgstr ""
-"Vous devez être <a href=\"#\" data-bs-toggle=\"modal\" data-bs-"
-"target=\"#DoliconnectLogin\">connecté pour</a> poster un commentaire."
-
-#: loops/comments.php:42
+#: loops/comments.php:51
 #, php-format
 msgid "You must be <a href=\"%s\">logged in</a> to post a comment."
 msgstr ""
 "Vous devez être <a href=\"%s\">connecté</a> pour publier un commentaire."
 
-#: loops/comments.php:47 loops/comments.php:48
+#: loops/comments.php:61
 msgid "Logged in as"
 msgstr "Connecté en tant que"
 
-#: loops/comments.php:49
-msgid "Log out of this account"
-msgstr "Déconnecter"
-
-#: loops/comments.php:53 loops/comments.php:54
+#: loops/comments.php:71 loops/comments.php:72
 msgid "Your name"
 msgstr "Votre nom"
 
-#: loops/comments.php:54
+#: loops/comments.php:71
 msgid "(required)"
 msgstr "(requis)"
 
-#: loops/comments.php:57 loops/comments.php:58
+#: loops/comments.php:75 loops/comments.php:76
 msgid "Your email address"
 msgstr "Votre adresse email"
 
-#: loops/comments.php:58
+#: loops/comments.php:75
 msgid "(required, but will not be published)"
 msgstr "(requis, mais ne sera pas publié)"
 
-#: loops/comments.php:61
-msgid "Your website url"
-msgstr "Votre site internet"
-
-#: loops/comments.php:62
+#: loops/comments.php:79
 msgid "Your website"
 msgstr "Votre site internet"
 
-#: loops/comments.php:62
+#: loops/comments.php:79
 msgid "if you have one (not required)"
 msgstr "si vous en avez un (non requis)"
 
-#: loops/comments.php:66
-msgid "Your comment"
-msgstr "Votre commentaire"
+#: loops/comments.php:80
+msgid "Your website url"
+msgstr "Votre site internet"
 
-#: loops/comments.php:67
+#: loops/comments.php:84
 msgid "Message"
 msgstr "Message"
 
-#: loops/comments.php:69
+#: loops/comments.php:85
+msgid "Your comment"
+msgstr "Votre commentaire"
+
+#: loops/comments.php:87
 msgid "Submit comment"
 msgstr "Envoyer votre commentaire"
 
-#: loops/content-doliproduct.php:13 loops/content-single.php:14
+#: loops/content-doliproduct.php:15
+msgid "Edit this item"
+msgstr "Modifier cet élément"
+
+#: loops/content-doliproduct.php:17 loops/content-single.php:18
 msgid "By"
 msgstr "Par"
+
+#: loops/content-doliproduct.php:23 loops/content-single.php:24
+#, php-format
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s commentaire"
+msgstr[1] "%s commentaires"
+
+#: loops/content-doliproduct.php:38 loops/content-single.php:39
+msgid "About the author"
+msgstr "À propos de l’auteur"
+
+#: loops/content-doliproductlist.php:16
+#, php-format
+msgid "View %s"
+msgstr "Voir %s"
 
 #: loops/content-doliproductlist.php:30 loops/content.php:29
 msgid "Previous"
@@ -683,9 +833,22 @@ msgstr "Précédent"
 msgid "Next"
 msgstr "Suivant"
 
+#: loops/content-full.php:12 loops/content-page.php:11
+msgid "Edit this page"
+msgstr "Modifier cette page"
+
 #: loops/content-search.php:19
 msgid "Sorry, your search yielded no results."
 msgstr "Désolé, votre recherche ne retourne aucun résultat."
+
+#: loops/content-single.php:16
+msgid "Edit this post"
+msgstr "Modifier cet article"
+
+#: loops/content.php:16
+#, php-format
+msgid "Read %s"
+msgstr "Lues %s"
 
 #: loops/content.php:20
 msgid "Post"
@@ -700,13 +863,16 @@ msgid "1 comment"
 msgstr "1 commentaire"
 
 #: loops/content.php:20
+msgid "% comments"
+msgstr "% commentaires"
+
+#: loops/content.php:20
 msgid "Comments are off"
 msgstr "Commentaires désactivés"
 
-#: navbar-search.php:12
-msgctxt "ptibogxivtheme"
-msgid "Search"
-msgstr "Chercher"
+#: navbar-search.php:13
+msgid "Search..."
+msgstr "Rechercher..."
 
 #: search.php:22
 msgid "Search Results for"
@@ -715,87 +881,3 @@ msgstr "Résultats de la recherche pour"
 #: taxonomy-doliproduct_category.php:22
 msgid "Category :"
 msgstr "Catégorie :"
-
-#~ msgid "Default"
-#~ msgstr "Par défaut"
-
-#~ msgid "Brite"
-#~ msgstr "Brite"
-
-#~ msgid "Cerulean"
-#~ msgstr "Cæruléum"
-
-#~ msgid "Cosmo"
-#~ msgstr "Cosmo"
-
-#~ msgid "Cyborg"
-#~ msgstr "Cyborg"
-
-#~ msgid "Darkly"
-#~ msgstr "Darkly"
-
-#~ msgid "Flatly"
-#~ msgstr "Flatly"
-
-#~ msgid "Journal"
-#~ msgstr "Journal"
-
-#~ msgid "Litera"
-#~ msgstr "Litera"
-
-#~ msgid "Lumen"
-#~ msgstr "Lumen"
-
-#~ msgid "Lux"
-#~ msgstr "Lux"
-
-#~ msgid "Materia"
-#~ msgstr "Materia"
-
-#~ msgid "Minty"
-#~ msgstr "Minty"
-
-#~ msgid "Morph"
-#~ msgstr "Morph"
-
-#~ msgid "Pulse"
-#~ msgstr "Pulsation"
-
-#~ msgid "Quartz"
-#~ msgstr "Quartz"
-
-#~ msgid "Sandstone"
-#~ msgstr "Grès"
-
-#~ msgid "Simplex"
-#~ msgstr "Simplex"
-
-#~ msgid "Sketchy"
-#~ msgstr "Sketchy"
-
-#~ msgid "Slate"
-#~ msgstr "Ardoise"
-
-#~ msgid "Solar"
-#~ msgstr "Solar"
-
-#~ msgid "Spacelab"
-#~ msgstr "Spacelab"
-
-#~ msgid "Superhero"
-#~ msgstr "Super-héros"
-
-#~ msgid "United"
-#~ msgstr "Fusionné"
-
-#~ msgid "Vapor"
-#~ msgstr "Vapor"
-
-#~ msgid "Yeti"
-#~ msgstr "Yéti"
-
-#~ msgid "Zephyr"
-#~ msgstr "Zephyr"
-
-#~ msgid "Account"
-#~ msgstr "Compte"

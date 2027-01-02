@@ -33,7 +33,6 @@ if ( function_exists( 'wp_body_open' ) ) {
     do_action( 'wp_body_open' );
 }
 ?>
-<a class="skip-link" href="#content"><?php esc_html_e( 'Skip to content', 'ptibogxivtheme' ); ?></a>
 
 <nav class="navbar md:navbar-expand bg-1 sticky-top <?php echo esc_attr( ptibogxivtheme_NavbarTopBg() ); ?>" data-bs-theme="<?php echo esc_attr( ptibogxivtheme_NavbarTopTheme() ); ?>" aria-label="<?php esc_attr_e( 'Primary navigation', 'ptibogxivtheme' ); ?>">
   <div class="<?php echo esc_attr( $container_class ); ?>">

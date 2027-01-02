@@ -15,7 +15,7 @@ get_header(); ?>
 </div>
   <div class="row"> 
     <div class="col-12">
-      <div id="content" role="main">
+      <div id="content" role="main" tabindex="-1">
         <?php get_template_part('loops/content', 'home'); ?>
       </div><!-- /#content -->
     </div>

@@ -13,14 +13,14 @@ function ptibogxivtheme_pagination() {
         'total' => $wp_query->max_num_pages,
         'mid_size' => 2,
         'prev_next' => true,
-        'prev_text' => __('<i class="fas fa-angle-left"></i> Newer', 'ptibogxivtheme'),
-        'next_text' => __('Older <i class="fas fa-angle-right"></i>', 'ptibogxivtheme'),
+        'prev_text' => '<span aria-hidden="true">&larr;</span> ' . esc_html__( 'Newer posts', 'ptibogxivtheme' ),
+        'next_text' => esc_html__( 'Older posts', 'ptibogxivtheme' ) . ' <span aria-hidden="true">&rarr;</span>',
         'type' => 'array'
     ) );
 
     // Vérifier si des liens de pagination existent
     if ( $paginate_links ) {
-        echo '<nav aria-label="Page navigation example">';
+        echo '<nav aria-label="' . esc_attr__( 'Posts navigation', 'ptibogxivtheme' ) . '">';
         echo '<ul class="pagination pagination-sm justify-content-center">';
 
         foreach ( $paginate_links as $link ) {

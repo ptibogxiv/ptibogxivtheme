@@ -74,29 +74,25 @@ function b4st_wp_link_pages($wp_links){
 
   $output .= '<br><hr>';
 
-  $output .= '<p class="text-muted"><big><em>Page ' . $current_page . ' of ' . $num_pages . '</em></big></p>';
-
-
+  $output .= '<p class="text-muted">' . sprintf( esc_html__( 'Page %1$s of %2$s', 'ptibogxivtheme' ), esc_html( number_format_i18n( $current_page ) ), esc_html( number_format_i18n( $num_pages ) ) ) . '</p>';
 
   // Start the pagination list
 
-	$output .= '<ul class="pagination">';
+	$output .= '<nav aria-label="' . esc_attr__( 'Page navigation', 'ptibogxivtheme' ) . '"><ul class="pagination">';
 
 
 
   // Fastbackward to first page in series
 
 	if ( $current_page > 2 )
-
-	$output .= '<li class="page-item"><a class="page-link" href="' . $post_base . '"><i class="fas fa-angle-double-left"></i></a></li>';
+	$output .= '<li class="page-item"><a class="page-link" href="' . esc_url( $post_base ) . '" aria-label="' . esc_attr__( 'First page', 'ptibogxivtheme' ) . '"><i class="fas fa-angle-double-left" aria-hidden="true"></i></a></li>';
 
 
 
   // Backward to previous page in series
 
 	if ( $current_page > 1 )
-
-		$output .= '<li class="page-item"><a class="page-link" href="' . $post_base . ($current_page - 1) . '"><i class="fas fa-angle-left"></i></a></li>';
+		$output .= '<li class="page-item"><a class="page-link" href="' . esc_url( $post_base . ( $current_page - 1 ) ) . '" aria-label="' . esc_attr__( 'Previous page', 'ptibogxivtheme' ) . '"><i class="fas fa-angle-left" aria-hidden="true"></i></a></li>';
 
 
 
@@ -107,12 +103,10 @@ function b4st_wp_link_pages($wp_links){
     $temp_key = $key + 1;
 
     if ( $current_page == $temp_key )
-
-      $output .= '<li  class="page-item active"><a class="page-link" href="' . $post_base . $temp_key . '">' . $temp_key . '</a></li>';
+      $output .= '<li class="page-item active"><span class="page-link" aria-current="page">' . esc_html( number_format_i18n( $temp_key ) ) . '</span></li>';
 
     else
-
-      $output .= '<li  class="page-item"><a class="page-link" href="' . $post_base . $temp_key . '">' . $temp_key . '</a></li>';
+      $output .= '<li class="page-item"><a class="page-link" href="' . esc_url( $post_base . $temp_key ) . '" aria-label="' . esc_attr( sprintf( __( 'Page %s', 'ptibogxivtheme' ), number_format_i18n( $temp_key ) ) ) . '">' . esc_html( number_format_i18n( $temp_key ) ) . '</a></li>';
 
 	}
 
@@ -121,22 +115,20 @@ function b4st_wp_link_pages($wp_links){
   // Forward to next page in series
 
 	if ( $current_page < $num_pages )
-
-		$output .= '<li class="page-item"><a class="page-link" href="' . $post_base . ($current_page + 1) . '"><i class="fas fa-angle-right"></i></a></li>';
+		$output .= '<li class="page-item"><a class="page-link" href="' . esc_url( $post_base . ( $current_page + 1 ) ) . '" aria-label="' . esc_attr__( 'Next page', 'ptibogxivtheme' ) . '"><i class="fas fa-angle-right" aria-hidden="true"></i></a></li>';
 
 
 
   // Fastforward to last page in series
 
   if ( $current_page < ($num_pages - 1) )
-
-    $output .= '<li class="page-item"><a class="page-link" href="' . $post_base . $num_pages . '"><i class="fas fa-angle-double-right"></i></a></li>';
+    $output .= '<li class="page-item"><a class="page-link" href="' . esc_url( $post_base . $num_pages ) . '" aria-label="' . esc_attr__( 'Last page', 'ptibogxivtheme' ) . '"><i class="fas fa-angle-double-right" aria-hidden="true"></i></a></li>';
 
 
 
   // Complete the pagination list
 
-	$output .= '</ul>';
+	$output .= '</ul></nav>';
 
 	return $output;
 

@@ -8,6 +8,52 @@ This may but be necessary when Bootstrap 4 is improved after alpha. */
   }
 }
 
+.skip-link {
+  position: absolute;
+  z-index: 2000;
+  inset-block-start: 1rem;
+  inset-inline-start: 1rem;
+  padding: 0.75rem 1rem;
+  color: #000;
+  background: #fff;
+  border: 2px solid currentColor;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.screen-reader-text {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+a:focus .screen-reader-text,
+button:focus .screen-reader-text {
+  position: static !important;
+  width: auto;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+  clip-path: none;
+  white-space: normal;
+}
+
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+
 .btn-circle {
         width: 30px;
         height: 30px;
@@ -39,6 +85,10 @@ This may but be necessary when Bootstrap 4 is improved after alpha. */
 }
 
 /* Main content */
+
+#content {
+  scroll-margin-block-start: 5rem;
+}
 
 #content article {
   margin: 20px 0
@@ -89,15 +139,6 @@ min-height: 95vh;
   margin: 10px 0
 }
 
-/* Hide form placeholders on focus */
-
-input:focus::-webkit-input-placeholder { color: transparent; }
-input:focus:-moz-placeholder { color: transparent; } /* FF 4-18 */
-input:focus::-moz-placeholder { color: transparent; } /* FF 19+ */
-textarea:focus::-webkit-input-placeholder { color: transparent; }
-textarea:focus:-moz-placeholder { color: transparent; } /* FF 4-18 */
-textarea:focus::-moz-placeholder { color: transparent; } /* FF 19+ */ 
-
 /* Card */
 
 /*.card-header {
@@ -110,7 +151,6 @@ textarea:focus::-moz-placeholder { color: transparent; } /* FF 19+ */
   margin-top: 40px
 }
 ol.commentlist {
-  counter-reset: li; /* Initiate a counter */
   padding: 0
 }
 ol.commentlist ul {
@@ -120,18 +160,6 @@ ol.commentlist > li {
   position: relative;
   margin: 0 0 20px 0;
   list-style: none /* Disable the normal item numbering */
-}
-ol.commentlist > li:before {
-  content: "Thread " counter(li); /* Use the counter as content */
-  counter-increment: li; /* Increment the counter by 1 */
-  position:absolute;  
-  top: 0;
-  right: 0;
-  border-bottom: 1px solid #ddd;
-  border-left: 1px solid #ddd;
-  border-bottom-left-radius: 4px;
-  padding: 5px 20px 5px 10px;
-  color: #999
 }
 ol.commentlist li ol,
 ol.commentlist li ul {

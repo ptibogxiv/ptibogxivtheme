@@ -33,6 +33,16 @@ function ptibogxivtheme_init() {
 	load_theme_textdomain( 'ptibogxivtheme', get_template_directory() . '/languages' );
 
 	add_theme_support( 'title-tag' );
+	add_theme_support( 'html5', array(
+		'search-form',
+		'comment-form',
+		'comment-list',
+		'gallery',
+		'caption',
+		'style',
+		'script',
+		'navigation-widgets',
+	) );
 
 	add_theme_support( 'custom-background', array(
 		'default-color'          => '',
@@ -173,12 +183,12 @@ function ptibogxivtheme_init() {
 		);
 
 		$html  = '<div class="btn-group d-flex" role="group" aria-label="' . esc_attr__( 'Social sharing', 'ptibogxivtheme' ) . '">';
-		$html .= '<a href="#" class="btn-text theme-secondary disabled w-100" role="button" aria-disabled="true"><i class="fas fa-share-alt fa-fw"></i></a>';
-		$html .= '<a href="mailto:?subject=' . $mailto_subject . '&body=' . $mailto_body . '" class="btn-solid theme-inverse w-100" role="button" target="_blank" rel="noopener noreferrer"><i class="fas fa-envelope fa-fw"></i></a>';
-		$html .= '<a href="' . esc_url( $facebook_url ) . '" class="btn-solid theme-primary btn-facebook w-100" role="button" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f fa-fw"></i></a>';
-		$html .= '<a href="' . esc_url( $twitter_url ) . '" class="btn-solid theme-info btn-twitter w-100" role="button" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-x-twitter fa-fw"></i></a>';
-		$html .= '<a href="' . esc_url( $linkedin_url ) . '" class="btn-solid theme-primary btn-linkedin w-100" role="button" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in fa-fw"></i></a>';
-		$html .= '<a href="' . esc_url( $pinterest_url ) . '" class="btn-solid theme-danger btn-pinterest w-100" role="button" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-pinterest fa-fw"></i></a>';
+		$html .= '<span class="btn-text theme-secondary disabled w-100" aria-hidden="true"><i class="fas fa-share-alt fa-fw"></i></span>';
+		$html .= '<a href="' . esc_url( 'mailto:?subject=' . $mailto_subject . '&body=' . $mailto_body ) . '" class="btn-solid theme-inverse w-100" aria-label="' . esc_attr__( 'Share by email', 'ptibogxivtheme' ) . '"><i class="fas fa-envelope fa-fw" aria-hidden="true"></i></a>';
+		$html .= '<a href="' . esc_url( $facebook_url ) . '" class="btn-solid theme-primary btn-facebook w-100" aria-label="' . esc_attr__( 'Share on Facebook', 'ptibogxivtheme' ) . '" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f fa-fw" aria-hidden="true"></i></a>';
+		$html .= '<a href="' . esc_url( $twitter_url ) . '" class="btn-solid theme-info btn-twitter w-100" aria-label="' . esc_attr__( 'Share on X', 'ptibogxivtheme' ) . '" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-x-twitter fa-fw" aria-hidden="true"></i></a>';
+		$html .= '<a href="' . esc_url( $linkedin_url ) . '" class="btn-solid theme-primary btn-linkedin w-100" aria-label="' . esc_attr__( 'Share on LinkedIn', 'ptibogxivtheme' ) . '" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in fa-fw" aria-hidden="true"></i></a>';
+		$html .= '<a href="' . esc_url( $pinterest_url ) . '" class="btn-solid theme-danger btn-pinterest w-100" aria-label="' . esc_attr__( 'Share on Pinterest', 'ptibogxivtheme' ) . '" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-pinterest fa-fw" aria-hidden="true"></i></a>';
 		$html .= '</div>';
 
 		return $html;
@@ -191,10 +201,11 @@ function ptibogxivtheme_init() {
 	function ptibogxivtheme_LoginMenu($redirect_to) {
 		global $current_user, $wpdb;
 		if ( !is_user_logged_in() ) {
-            $html = '<li class="nav-item"><a class="nav-link ' . ptibogxivtheme_NavbarTopFg() . '" href="' . wp_login_url( $redirect_to ) . '" title="' . __( 'My account', 'ptibogxivtheme' ) . '"><i class="fa-regular fa-circle-user fa-2x fa-fw"></i></a></li>';
+            $html = '<li class="nav-item"><a class="nav-link ' . ptibogxivtheme_NavbarTopFg() . '" href="' . esc_url( wp_login_url( $redirect_to ) ) . '" aria-label="' . esc_attr__( 'My account', 'ptibogxivtheme' ) . '"><i class="fa-regular fa-circle-user fa-2x fa-fw" aria-hidden="true"></i></a></li>';
         } else {
+            $account_menu_id = wp_unique_id( 'account-menu-' );
             $html = '<li class="nav-item">
-            <button class="nav-link ' . ptibogxivtheme_NavbarTopFg() . '" type="button" data-bs-toggle="menu" data-bs-placement="bottom-end" aria-expanded="false" title="' . __( 'My account', 'ptibogxivtheme' ) . '">';
+            <button class="nav-link ' . ptibogxivtheme_NavbarTopFg() . '" type="button" data-bs-toggle="menu" data-bs-placement="bottom-end" aria-controls="' . esc_attr( $account_menu_id ) . '" aria-expanded="false" aria-label="' . esc_attr__( 'My account menu', 'ptibogxivtheme' ) . '">';
 			$entity = get_current_blog_id();
         	$table_prefix = $wpdb->get_blog_prefix( $entity );
         	$nam = $table_prefix . 'member_photo';
@@ -207,9 +218,9 @@ function ptibogxivtheme_init() {
 				$html .= '</span>';
 			}
 			$html .= '</button>
-            <div class="menu">
+            <div class="menu" id="' . esc_attr( $account_menu_id ) . '">
 			<h6 class="menu-header">' . __( 'Welcome', 'ptibogxivtheme' ) . ' ' . ucwords(esc_html($current_user->user_firstname)) . '!</h6>
-            <a class="menu-item" href="' . doliconnecturl('doliaccount') . '" title="' . __( 'My account', 'ptibogxivtheme' ) . '"><i class="fa-solid fa-circle-user fa-fw"></i> ' . __( 'My account', 'ptibogxivtheme' ) . '</a>';
+            <a class="menu-item" href="' . esc_url( doliconnecturl('doliaccount') ) . '"><i class="fa-solid fa-circle-user fa-fw" aria-hidden="true"></i> ' . esc_html__( 'My account', 'ptibogxivtheme' ) . '</a>';
             $dolibarr_user = doliConnect( 'user', wp_get_current_user() );
             if ( isset( $dolibarr_user->id, $dolibarr_user->dolibarr_url ) && $dolibarr_user->id > 0 ) {
             	$html .= '<hr class="menu-divider">
@@ -217,10 +228,10 @@ function ptibogxivtheme_init() {
             }
             if ( ( empty(get_theme_mod( 'ptibogxivtheme_adminbar')) && current_user_can( 'edit_posts' )) || ( !empty(get_theme_mod( 'ptibogxivtheme_adminbar')) && current_user_can( 'edit_posts') && wp_get_current_user()->show_admin_bar_front == 'false' ) ) {
                 $html .= '<hr class="menu-divider">
-                <a class="menu-item" href="' . admin_url('index.php') . '" title="' . __( 'Administration', 'ptibogxivtheme' ) . '"><i class="fa-solid fa-cogs fa-fw"></i> ' . __( 'Administration', 'ptibogxivtheme' ) . '</a>';
+                <a class="menu-item" href="' . esc_url( admin_url('index.php') ) . '"><i class="fa-solid fa-cogs fa-fw" aria-hidden="true"></i> ' . esc_html__( 'Administration', 'ptibogxivtheme' ) . '</a>';
             }
             $html .= '<hr class="menu-divider">';
-            $html .= '<a class="menu-item" href="' . wp_logout_url( $redirect_to ) . '" title="' . __( 'Logout', 'ptibogxivtheme' ) . '"><i class="fa-solid fa-right-from-bracket fa-fw"></i>' . __( 'Logout', 'ptibogxivtheme' ) . '</a>';
+            $html .= '<a class="menu-item" href="' . esc_url( wp_logout_url( $redirect_to ) ) . '"><i class="fa-solid fa-right-from-bracket fa-fw" aria-hidden="true"></i> ' . esc_html__( 'Logout', 'ptibogxivtheme' ) . '</a>';
             $html .= '</div></li>';
      	}
 	return $html;

@@ -33,11 +33,12 @@ if ( function_exists( 'wp_body_open' ) ) {
     do_action( 'wp_body_open' );
 }
 ?>
+<a class="skip-link" href="#content"><?php esc_html_e( 'Skip to content', 'ptibogxivtheme' ); ?></a>
 
-<nav class="navbar md:navbar-expand bg-1 sticky-top <?php echo esc_attr( ptibogxivtheme_NavbarTopBg() ); ?>" data-bs-theme="<?php echo esc_attr( ptibogxivtheme_NavbarTopTheme() ); ?>">
+<nav class="navbar md:navbar-expand bg-1 sticky-top <?php echo esc_attr( ptibogxivtheme_NavbarTopBg() ); ?>" data-bs-theme="<?php echo esc_attr( ptibogxivtheme_NavbarTopTheme() ); ?>" aria-label="<?php esc_attr_e( 'Primary navigation', 'ptibogxivtheme' ); ?>">
   <div class="<?php echo esc_attr( $container_class ); ?>">
     <?php if (get_theme_mod( 'ptibogxivtheme_brand_style') == 'home_mode' && (! empty(get_theme_mod( 'ptibogxivtheme_carousel')) || get_header_image())) { ?>
-    <a class="navbar-brand" href="<?php echo esc_url( home_url('/') ); ?>"><div class='d-block md:d-none'><?php echo esc_html( get_bloginfo( 'name' ) ); ?></div><div class='d-none md:d-block'><i class='fa-regular fa-home'></i></div></a>
+    <a class="navbar-brand" href="<?php echo esc_url( home_url('/') ); ?>" aria-label="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?>"><div class='d-block md:d-none'><?php echo esc_html( get_bloginfo( 'name' ) ); ?></div><div class='d-none md:d-block' aria-hidden="true"><i class='fa-regular fa-home'></i></div></a>
     <?php } elseif (get_theme_mod( 'ptibogxivtheme_brand_style') == 'dual_mode' && !get_header_image()) {
     $image_attributes = wp_get_attachment_image_src( get_theme_mod( 'custom_logo' ), 'full', false); 
     if ( $image_attributes ) : ?>
@@ -81,14 +82,20 @@ if ( function_exists( 'wp_body_open' ) ) {
         <div class="d-flex d-none md:d-block">
           <ul class="navbar-nav">
             <?php if ( ( function_exists('doliModalButton') && function_exists('doliListLang') && !empty(doliListLang(array( 'raw' => 1 ))) ) && !(is_multisite() && !empty(get_theme_mod( 'ptibogxivtheme_networkbar_color'))) ) { ?>
-              <li class="nav-item"><?php echo doliModalButton('doliSelectlang', 'doliselectlangheader', "<i class='fa-solid fa-language fa-2x fa-fw'></i>", 'button', 'nav-link '.ptibogxivtheme_NavbarTopFg(), get_the_ID(), $query_string); ?></li>
+              <li class="nav-item"><?php echo doliModalButton('doliSelectlang', 'doliselectlangheader', "<i class='fa-solid fa-language fa-2x fa-fw' aria-hidden='true'></i><span class='screen-reader-text'>".esc_html__('Choose language', 'ptibogxivtheme')."</span>", 'button', 'nav-link '.ptibogxivtheme_NavbarTopFg(), get_the_ID(), $query_string); ?></li>
             <?php } ?>
             <?php echo ptibogxivtheme_LoginMenu($redirect_to); ?>
-            <?php if ( function_exists('doliconnecturl') && doliconnectid('dolicart') > 0 ) { ?>
+            <?php if ( function_exists('doliconnecturl') && doliconnectid('dolicart') > 0 ) {
+              $cart_item_count = doliconnect_countitems( doliConnect( 'order', wp_get_current_user() ) );
+              $cart_aria_label = sprintf(
+                _n( 'Cart, %s item', 'Cart, %s items', $cart_item_count, 'ptibogxivtheme' ),
+                number_format_i18n( $cart_item_count )
+              );
+            ?>
               <?php if (!is_page(doliconnectid('dolicart')) && function_exists('doliOffcanvasCart')) { ?>
-                <li class="nav-item"><a class="nav-link <?php echo esc_attr( ptibogxivtheme_NavbarTopFg() ); ?>" type="button" data-bs-toggle="drawer" data-bs-target="#offcanvasDoliCartLabel" aria-controls="offcanvasDoliCartLabel" aria-label="<?php esc_attr_e('Cart', 'ptibogxivtheme'); ?>"><span class="fa-layers fa-2x fa-fw"><i class="fa-solid fa-basket-shopping"></i><span class="fa-layers-counter" id="DoliHeaderCartItems" style="background:Tomato"><?php echo esc_html( (string) doliconnect_countitems(doliConnect('order', wp_get_current_user())) ); ?></span></span></a></li>
+                <li class="nav-item"><button type="button" class="nav-link <?php echo esc_attr( ptibogxivtheme_NavbarTopFg() ); ?>" data-bs-toggle="drawer" data-bs-target="#offcanvasDoliCartLabel" aria-controls="offcanvasDoliCartLabel" aria-expanded="false" aria-label="<?php echo esc_attr( $cart_aria_label ); ?>"><span class="fa-layers fa-2x fa-fw"><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i><span class="fa-layers-counter" id="DoliHeaderCartItems" style="background:Tomato"><?php echo esc_html( number_format_i18n( $cart_item_count ) ); ?></span></span></button></li>
               <?php } else { ?>
-                <li class="nav-item"><a class="nav-link <?php echo esc_attr( ptibogxivtheme_NavbarTopFg() ); ?>" href="<?php echo esc_url( doliconnecturl('dolicart') ); ?>" title="<?php esc_attr_e('Cart', 'ptibogxivtheme'); ?>"><span class="fa-layers fa-2x fa-fw"><i class="fa-solid fa-basket-shopping"></i><span class="fa-layers-counter" id="DoliFooterCartItems" style="background:Tomato"><?php echo esc_html( (string) doliconnect_countitems(doliConnect('order', wp_get_current_user())) ); ?></span></span></a></li>
+                <li class="nav-item"><a class="nav-link <?php echo esc_attr( ptibogxivtheme_NavbarTopFg() ); ?>" href="<?php echo esc_url( doliconnecturl('dolicart') ); ?>" aria-label="<?php echo esc_attr( $cart_aria_label ); ?>"><span class="fa-layers fa-2x fa-fw"><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i><span class="fa-layers-counter" id="DoliFooterCartItems" style="background:Tomato"><?php echo esc_html( number_format_i18n( $cart_item_count ) ); ?></span></span></a></li>
               <?php } ?>
             <?php } ?>
           </ul>

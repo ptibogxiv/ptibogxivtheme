@@ -210,9 +210,10 @@ function ptibogxivtheme_init() {
             <div class="menu">
 			<h6 class="menu-header">' . __( 'Welcome', 'ptibogxivtheme' ) . ' ' . ucwords(esc_html($current_user->user_firstname)) . '!</h6>
             <a class="menu-item" href="' . doliconnecturl('doliaccount') . '" title="' . __( 'My account', 'ptibogxivtheme' ) . '"><i class="fa-solid fa-circle-user fa-fw"></i> ' . __( 'My account', 'ptibogxivtheme' ) . '</a>';
-            if ( isset(doliConnect('user', wp_get_current_user())->id) && doliConnect('user', wp_get_current_user())->id > 0 ) {
+            $dolibarr_user = doliConnect( 'user', wp_get_current_user() );
+            if ( isset( $dolibarr_user->id, $dolibarr_user->dolibarr_url ) && $dolibarr_user->id > 0 ) {
             	$html .= '<hr class="menu-divider">
-                <a class="menu-item" href="' . doliConnect('user', wp_get_current_user())->dolibarr_url . '" rel="noopener" title="' . __( 'Dolibarr', 'ptibogxivtheme' ) . '" target="_dolibarr"><i class="fa-brands fa-dolibarr fa-fw"></i> ' . __( 'Dolibarr', 'ptibogxivtheme' ) . '</a>';
+                <a class="menu-item" href="' . esc_url( $dolibarr_user->dolibarr_url ) . '" rel="noopener" title="' . esc_attr__( 'Dolibarr', 'ptibogxivtheme' ) . '" target="_dolibarr"><i class="fa-brands fa-dolibarr fa-fw"></i> ' . esc_html__( 'Dolibarr', 'ptibogxivtheme' ) . '</a>';
             }
             if ( ( empty(get_theme_mod( 'ptibogxivtheme_adminbar')) && current_user_can( 'edit_posts' )) || ( !empty(get_theme_mod( 'ptibogxivtheme_adminbar')) && current_user_can( 'edit_posts') && wp_get_current_user()->show_admin_bar_front == 'false' ) ) {
                 $html .= '<hr class="menu-divider">

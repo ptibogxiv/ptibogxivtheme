@@ -8,7 +8,7 @@ function ptibogxivtheme_comment($comment, $args, $depth) {
   $GLOBALS['comment'] = $comment;
 ?>
 
-<li id="comment-<?php comment_ID(); ?>" <?php comment_class( 'card border-light' ); ?>>
+<li id="comment-<?php comment_ID(); ?>" <?php comment_class( 'card' ); ?>>
   <div class="card-body">
     <div class="comment-author vcard">
       <div style="width: 60px; float: left;">
@@ -23,13 +23,13 @@ function ptibogxivtheme_comment($comment, $args, $depth) {
       </div>
     </div>
     <div class="row">
-      <div class="col-sm-12">
+      <div class="col-12">
         <hr>
       	<?php comment_text() ?>
       </div>  
     </div>
     <div class="reply">
-      <p class="text-right"><?php edit_comment_link( '<span class="btn btn-warning">' . esc_html__( 'Edit', 'ptibogxivtheme' ) . '</span>', ' ', '' ); ?> <?php comment_reply_link( array_merge( $args, array( 'add_below' => 'comment', 'depth' => $depth, 'max_depth' => $args['max_depth'] ) ) ); ?></p>
+      <p class="text-end"><?php edit_comment_link( '<span class="btn-solid theme-warning">' . esc_html__( 'Edit', 'ptibogxivtheme' ) . '</span>', ' ', '' ); ?> <?php comment_reply_link( array_merge( $args, array( 'add_below' => 'comment', 'depth' => $depth, 'max_depth' => $args['max_depth'] ) ) ); ?></p>
     </div>
   </div>
 </li>

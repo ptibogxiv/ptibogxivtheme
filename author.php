@@ -16,7 +16,7 @@ if (
   <div class="container">
     <div class="row">
 
-      <div class="<?php if(is_active_sidebar('sidebar-widget-area')): ?>col-sm-8<?php else: ?>col-sm-12<?php endif; ?>">
+      <div class="<?php if(is_active_sidebar('sidebar-widget-area')): ?>sm:col-8<?php else: ?>col-12<?php endif; ?>">
 
         <header class="page-header">
           <?php if ($isAuthor === true): ?>
@@ -33,7 +33,7 @@ if (
         <?php endif; ?>
       </div>
 
-      <div class="col-sm-4" id="sidebar">
+      <div class="sm:col-4" id="sidebar">
         <?php get_sidebar(); ?>
       </div>
 

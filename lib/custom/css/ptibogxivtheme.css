@@ -1,5 +1,4 @@
-/* Fix for container within navbar on small viewports, for Firefox and Chrome.
-This may but be necessary when Bootstrap 4 is improved after alpha. */
+/* Keep the navbar container positioned correctly on small viewports. */
 
 @media (max-width: 575px) {
   .navbar > .container {
@@ -35,6 +34,15 @@ This may but be necessary when Bootstrap 4 is improved after alpha. */
   clip-path: inset(50%);
   white-space: nowrap;
   border: 0;
+}
+
+/* Keep the existing translated footer markup styled with Bootstrap 6 colors. */
+.text-danger {
+  color: var(--bs-danger-fg);
+}
+
+.text-success {
+  color: var(--bs-success-fg);
 }
 
 a:focus .screen-reader-text,

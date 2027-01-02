@@ -185,10 +185,10 @@ function ptibogxivtheme_init() {
 		$html  = '<div class="btn-group d-flex" role="group" aria-label="' . esc_attr__( 'Social sharing', 'ptibogxivtheme' ) . '">';
 		$html .= '<span class="btn-text theme-secondary disabled w-100" aria-hidden="true"><i class="fas fa-share-alt fa-fw"></i></span>';
 		$html .= '<a href="' . esc_url( 'mailto:?subject=' . $mailto_subject . '&body=' . $mailto_body ) . '" class="btn-solid theme-inverse w-100" aria-label="' . esc_attr__( 'Share by email', 'ptibogxivtheme' ) . '"><i class="fas fa-envelope fa-fw" aria-hidden="true"></i></a>';
-		$html .= '<a href="' . esc_url( $facebook_url ) . '" class="btn-solid theme-primary btn-facebook w-100" aria-label="' . esc_attr__( 'Share on Facebook', 'ptibogxivtheme' ) . '" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f fa-fw" aria-hidden="true"></i></a>';
-		$html .= '<a href="' . esc_url( $twitter_url ) . '" class="btn-solid theme-info btn-twitter w-100" aria-label="' . esc_attr__( 'Share on X', 'ptibogxivtheme' ) . '" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-x-twitter fa-fw" aria-hidden="true"></i></a>';
-		$html .= '<a href="' . esc_url( $linkedin_url ) . '" class="btn-solid theme-primary btn-linkedin w-100" aria-label="' . esc_attr__( 'Share on LinkedIn', 'ptibogxivtheme' ) . '" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in fa-fw" aria-hidden="true"></i></a>';
-		$html .= '<a href="' . esc_url( $pinterest_url ) . '" class="btn-solid theme-danger btn-pinterest w-100" aria-label="' . esc_attr__( 'Share on Pinterest', 'ptibogxivtheme' ) . '" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-pinterest fa-fw" aria-hidden="true"></i></a>';
+		$html .= '<a href="' . esc_url( $facebook_url ) . '" class="btn-solid theme-primary w-100" aria-label="' . esc_attr__( 'Share on Facebook', 'ptibogxivtheme' ) . '" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f fa-fw" aria-hidden="true"></i></a>';
+		$html .= '<a href="' . esc_url( $twitter_url ) . '" class="btn-solid theme-info w-100" aria-label="' . esc_attr__( 'Share on X', 'ptibogxivtheme' ) . '" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-x-twitter fa-fw" aria-hidden="true"></i></a>';
+		$html .= '<a href="' . esc_url( $linkedin_url ) . '" class="btn-solid theme-primary w-100" aria-label="' . esc_attr__( 'Share on LinkedIn', 'ptibogxivtheme' ) . '" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in fa-fw" aria-hidden="true"></i></a>';
+		$html .= '<a href="' . esc_url( $pinterest_url ) . '" class="btn-solid theme-danger w-100" aria-label="' . esc_attr__( 'Share on Pinterest', 'ptibogxivtheme' ) . '" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-pinterest fa-fw" aria-hidden="true"></i></a>';
 		$html .= '</div>';
 
 		return $html;

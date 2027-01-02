@@ -74,7 +74,7 @@ function b4st_wp_link_pages($wp_links){
 
   $output .= '<br><hr>';
 
-  $output .= '<p class="text-muted">' . sprintf( esc_html__( 'Page %1$s of %2$s', 'ptibogxivtheme' ), esc_html( number_format_i18n( $current_page ) ), esc_html( number_format_i18n( $num_pages ) ) ) . '</p>';
+  $output .= '<p class="fg-secondary">' . sprintf( esc_html__( 'Page %1$s of %2$s', 'ptibogxivtheme' ), esc_html( number_format_i18n( $current_page ) ), esc_html( number_format_i18n( $num_pages ) ) ) . '</p>';
 
   // Start the pagination list
 

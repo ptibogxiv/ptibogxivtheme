@@ -7,7 +7,7 @@ function ptibogxivtheme_search_form( $form ) {
 		<div class="input-group">
 			<label class="screen-reader-text" for="' . esc_attr( $search_id ) . '">' . esc_html__( 'Search for:', 'ptibogxivtheme' ) . '</label>
 			<input type="search" class="form-control" name="s" id="' . esc_attr( $search_id ) . '" value="' . esc_attr( get_search_query() ) . '" placeholder="' . esc_attr__( 'Your search', 'ptibogxivtheme' ) . '">
-			<button class="btn btn-primary" type="submit" aria-label="' . esc_attr__( 'Search', 'ptibogxivtheme' ) . '"><i class="fas fa-search" aria-hidden="true"></i></button>
+			<button class="btn-solid theme-primary" type="submit" aria-label="' . esc_attr__( 'Search', 'ptibogxivtheme' ) . '"><i class="fas fa-search" aria-hidden="true"></i></button>
 		</div>
 	</form>';
 }

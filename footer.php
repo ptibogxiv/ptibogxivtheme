@@ -65,19 +65,19 @@ foreach ( $social_networks as $social => $url ) {
     <?php dynamic_sidebar('address-footer-widget-area'); ?>
   </div>
   <div class="col-6"><h2 class="h5"><?php esc_html_e('Resources', 'ptibogxivtheme'); ?></h2>
-<?php if ((current_user_can( 'administrator' ) or current_user_can( 'editor' )) && defined('PTIBOGXIV_NET_WEBMAIL')) { ?><br><a href="<?php echo esc_url( (string) constant('PTIBOGXIV_NET_WEBMAIL') ); ?>" rel="noopener noreferrer" class="text-reset" target="_webmail">Webmail</a><?php } ?>
-<?php if ((current_user_can( 'administrator' ) or current_user_can( 'editor' )) && defined('PTIBOGXIV_NET_CLOUD')) { ?><br><a href="<?php echo esc_url( (string) constant('PTIBOGXIV_NET_CLOUD') ); ?>" rel="noopener noreferrer" class="text-reset" target="_cloud">Serveur/Cloud</a><?php } ?>
-<?php if (!empty(doliconnectid('dolitos'))) { ?><br><a href="<?php echo esc_url( doliconnecturl('dolitos') ); ?>" class="text-reset"><?php esc_html_e('Terms of service', 'ptibogxivtheme'); ?></a><?php } ?>
+<?php if ((current_user_can( 'administrator' ) or current_user_can( 'editor' )) && defined('PTIBOGXIV_NET_WEBMAIL')) { ?><br><a href="<?php echo esc_url( (string) constant('PTIBOGXIV_NET_WEBMAIL') ); ?>" rel="noopener noreferrer" class="fg-reset" target="_webmail">Webmail</a><?php } ?>
+<?php if ((current_user_can( 'administrator' ) or current_user_can( 'editor' )) && defined('PTIBOGXIV_NET_CLOUD')) { ?><br><a href="<?php echo esc_url( (string) constant('PTIBOGXIV_NET_CLOUD') ); ?>" rel="noopener noreferrer" class="fg-reset" target="_cloud">Serveur/Cloud</a><?php } ?>
+<?php if (!empty(doliconnectid('dolitos'))) { ?><br><a href="<?php echo esc_url( doliconnecturl('dolitos') ); ?>" class="fg-reset"><?php esc_html_e('Terms of service', 'ptibogxivtheme'); ?></a><?php } ?>
 </div></div></div><div class="col-6">
 </div><div class="col-6">
 <?php if ( function_exists('dolikiosk') && dolikiosk() ) { ?>
-  <div class="text-right" id="dolikiosk"><?php esc_html_e('Kiosk mode ON', 'ptibogxivtheme'); ?> <i class="fa-solid fa-desktop"></i></div>
+  <div class="text-end" id="dolikiosk"><?php esc_html_e('Kiosk mode ON', 'ptibogxivtheme'); ?> <i class="fa-solid fa-desktop"></i></div>
 <?php } ?>
 </div></div>
 <br>
 <div class="row">
 <div class="col">
-  <p class="text-center"><small><i class="fa-regular fa-copyright"></i> <?php echo esc_html( date_i18n( 'Y' ) ); ?> <?php echo esc_html( get_bloginfo('name') ); ?><br><?php esc_html_e('All rights reserved', 'ptibogxivtheme'); ?><?php if (function_exists('doliModalButton')) { ?> - <?php echo doliModalButton('legacy', 'legacyfooter', esc_html__('Legal notice', 'ptibogxivtheme'), 'a' , 'text-reset'); } ?></p>
+  <p class="text-center"><small><i class="fa-regular fa-copyright"></i> <?php echo esc_html( date_i18n( 'Y' ) ); ?> <?php echo esc_html( get_bloginfo('name') ); ?><br><?php esc_html_e('All rights reserved', 'ptibogxivtheme'); ?><?php if (function_exists('doliModalButton')) { ?> - <?php echo doliModalButton('legacy', 'legacyfooter', esc_html__('Legal notice', 'ptibogxivtheme'), 'a' , 'fg-reset'); } ?></p>
   <p class="text-center"><small><?php 
   $credit_allowed_html = array(
     'a' => array(
@@ -93,17 +93,17 @@ foreach ( $social_networks as $social => $url ) {
   if ( defined('PTIBOGXIV_NET') ) {
     echo wp_kses(
       sprintf(
-        __( 'Designed with <i class="fa-solid fa-heart fg-danger"></i> by <b>%s</b> and hosted with <i class="fa-solid fa-leaf fg-success"></i> by <b>%s</b>', 'ptibogxivtheme' ),
-        '<a href="https://ptibogxiv.eu" rel="noopener noreferrer" class="text-reset">ptibogxiv.eu</a>',
-        '<a href="https://www.infomaniak.com/goto/fr/home?utm_term=5de6793fdf41b" rel="noopener noreferrer" class="text-reset">Infomaniak</a>'
+        __( 'Designed with <i class="fas fa-heart text-danger"></i> by <b>%s</b> and hosted with <i class="fas fa-leaf text-success"></i> by <b>%s</b>', 'ptibogxivtheme' ),
+        '<a href="https://ptibogxiv.eu" rel="noopener noreferrer" class="fg-reset">ptibogxiv.eu</a>',
+        '<a href="https://www.infomaniak.com/goto/fr/home?utm_term=5de6793fdf41b" rel="noopener noreferrer" class="fg-reset">Infomaniak</a>'
       ),
       $credit_allowed_html
     );
   } else {
     echo wp_kses(
       sprintf(
-        __( 'Designed with <i class="fa-solid fa-heart fg-danger"></i> by <b>%s</b>', 'ptibogxivtheme' ),
-        '<a href="https://ptibogxiv.eu" rel="noopener noreferrer" class="text-reset">ptibogxiv.eu</a>'
+        __( 'Designed with <i class="fas fa-heart text-danger"></i> by <b>%s</b>', 'ptibogxivtheme' ),
+        '<a href="https://ptibogxiv.eu" rel="noopener noreferrer" class="fg-reset">ptibogxiv.eu</a>'
       ),
       $credit_allowed_html
     );
